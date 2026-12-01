@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Kids Learning Academy | Early Learning &amp; Child Care in Miami, FL</title>
+<meta name="description" content="The Kids Learning Academy in Miami, FL. A caring, playful place for children to learn and grow. Call (786) 801-0634.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1f2a5a;
+  --navy-2:#2c3a78;
+  --sun:#ffc83d;
+  --coral:#ff6b5b;
+  --teal:#1fb5a8;
+  --sky:#e9f4ff;
+  --cream:#fffaf0;
+  --ink:#24283b;
+  --muted:#5d6380;
+  --radius:20px;
+  --shadow:0 10px 30px rgba(31,42,90,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px;padding-bottom:76px}
+h1,h2,h3{font-family:'Baloo 2',cursive;line-height:1.15;color:var(--navy)}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* preview banner */
+.preview{background:var(--navy);color:#dfe4ff;font-size:13px;text-align:center;padding:7px 14px;letter-spacing:.2px}
+.preview strong{color:var(--sun);font-weight:800}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid #f0ead8;position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-name{font-family:'Baloo 2';font-weight:800;font-size:19px;color:var(--navy);line-height:1.05}
+.brand-name span{display:block;font-family:'Nunito';font-weight:700;font-size:12px;color:var(--teal);letter-spacing:.5px;text-transform:uppercase}
+.head-call{display:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:999px;padding:16px 26px;font-size:18px;transition:transform .15s ease,box-shadow .15s ease;border:0;cursor:pointer}
+.btn:active{transform:scale(.98)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-call{background:var(--coral);color:#fff;box-shadow:0 8px 20px rgba(255,107,91,.35)}
+.btn-call:hover{box-shadow:0 12px 26px rgba(255,107,91,.45);transform:translateY(-2px)}
+.btn-text{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn-text:hover{background:var(--navy);color:#fff}
+.btn-mail{background:var(--teal);color:#fff}
+.btn-block{width:100%}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff7e0 0%,var(--cream) 100%);padding:44px 0 60px}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:34px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #f3e6c0;color:var(--navy);font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--teal);display:block}
+.hero h1{font-size:40px;font-weight:800;margin-bottom:14px}
+.hero h1 .hl{color:var(--coral)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:26px}
+.hero-ctas{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.hero-note{margin-top:14px;font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.hero-note svg{width:18px;height:18px;color:var(--teal)}
+.hero-art{max-width:440px;margin:0 auto;width:100%}
+.blob{position:absolute;border-radius:50%;z-index:1;opacity:.55}
+.b1{width:220px;height:220px;background:var(--sun);top:-80px;right:-70px}
+.b2{width:140px;height:140px;background:#bfe9e4;bottom:-50px;left:-40px}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 38px}
+.sec-head .kicker{font-weight:800;color:var(--teal);text-transform:uppercase;letter-spacing:1.5px;font-size:13px}
+.sec-head h2{font-size:32px;margin:6px 0 10px}
+.sec-head p{color:var(--muted)}
+
+.services{background:#fff}
+.grid{display:grid;gap:18px}
+.card{background:var(--cream);border-radius:var(--radius);padding:24px;border:1px solid #f2ead6;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.icon{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-bottom:14px}
+.icon svg{width:30px;height:30px}
+.c1 .icon{background:#ffe9e6;color:var(--coral)}
+.c2 .icon{background:#fff3cc;color:#d99a00}
+.c3 .icon{background:#d9f4f1;color:var(--teal)}
+.c4 .icon{background:#e3e8ff;color:var(--navy-2)}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:16px}
+
+/* why */
+.why{background:var(--navy);color:#e6e9ff;position:relative;overflow:hidden}
+.why .sec-head h2{color:#fff}
+.why .sec-head p{color:#c3c9ee}
+.why .sec-head .kicker{color:var(--sun)}
+.why-item{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:22px}
+.why-item .dot{flex:none;width:46px;height:46px;border-radius:50%;background:var(--sun);color:var(--navy);display:grid;place-items:center}
+.why-item .dot svg{width:24px;height:24px}
+.why-item h3{color:#fff;font-size:20px;margin-bottom:4px}
+.why-item p{color:#c9cfee;font-size:16px}
+
+/* area */
+.area-box{background:#fff;border-radius:28px;box-shadow:var(--shadow);overflow:hidden;display:grid}
+.area-info{padding:30px}
+.area-info h2{font-size:30px;margin-bottom:10px}
+.area-info p{color:var(--muted);margin-bottom:18px}
+.addr{display:flex;gap:12px;align-items:flex-start;background:var(--sky);border-radius:16px;padding:16px;font-weight:700;color:var(--navy)}
+.addr svg{width:26px;height:26px;color:var(--coral);flex:none;margin-top:2px}
+.map-art{background:linear-gradient(135deg,#d9f4f1,#e9f4ff);min-height:230px;position:relative}
+.map-art svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--cream),#fff1d6)}
+.contact-card{background:#fff;border-radius:28px;box-shadow:var(--shadow);padding:32px 24px;text-align:center;max-width:640px;margin:0 auto}
+.contact-card h2{font-size:32px;margin-bottom:8px}
+.contact-card p{color:var(--muted);margin-bottom:22px}
+.phone-big{display:block;font-family:'Baloo 2';font-weight:800;font-size:34px;color:var(--navy);text-decoration:none;margin-bottom:20px}
+.contact-btns{display:grid;gap:12px}
+.email-line{margin-top:18px;font-size:15px;color:var(--muted);word-break:break-all}
+.email-line a{color:var(--navy-2);font-weight:700}
+
+footer{background:var(--navy);color:#c3c9ee;padding:36px 0;text-align:center;font-size:15px}
+footer .f-name{font-family:'Baloo 2';font-weight:800;color:#fff;font-size:22px}
+footer a{color:var(--sun);font-weight:800;text-decoration:none}
+footer small{display:block;margin-top:12px;opacity:.7}
+
+/* sticky mobile call */
+.sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid #eee;display:flex;gap:10px}
+.sticky-call .btn{padding:14px 18px;font-size:17px;flex:1}
+.sticky-call .btn-text{flex:0 0 auto}
+
+@media (min-width:700px){
+  .grid.cols{grid-template-columns:repeat(2,1fr)}
+  .hero-ctas{flex-direction:row}
+  .contact-btns{grid-template-columns:1fr 1fr}
+  .contact-btns .btn-mail{grid-column:1 / -1}
+}
+@media (min-width:960px){
+  body{padding-bottom:0}
+  .sticky-call{display:none}
+  .head-call{display:inline-flex;padding:11px 20px;font-size:16px}
+  .hero{padding:72px 0 90px}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
+  .hero h1{font-size:58px}
+  .grid.cols{grid-template-columns:repeat(4,1fr)}
+  .grid.why-grid{grid-template-columns:repeat(2,1fr)}
+  .area-box{grid-template-columns:1fr 1fr}
+  .area-info{padding:44px}
+  section{padding:88px 0}
+  .sec-head h2{font-size:40px}
+}
+</style>
+</head>
+<body>
+
+<div class="preview">Free preview website made for <strong>The Kids Learning Academy</strong>. Like it? It can be yours.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="brand" aria-label="The Kids Learning Academy home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="2" y="2" width="44" height="44" rx="14" fill="#1f2a5a"/>
+        <rect x="9" y="25" width="13" height="13" rx="3" fill="#ff6b5b"/>
+        <rect x="26" y="25" width="13" height="13" rx="3" fill="#1fb5a8"/>
+        <rect x="17.5" y="10" width="13" height="13" rx="3" fill="#ffc83d"/>
+      </svg>
+      <div class="brand-name">The Kids Learning Academy<span>Miami, Florida</span></div>
+    </a>
+    <a class="btn btn-call head-call" href="tel:+17868010634">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      (786) 801-0634
+    </a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><i></i> Early learning in Miami, FL</div>
+      <h1>A happy place where kids <span class="hl">learn, play &amp; grow.</span></h1>
+      <p class="lead">Caring, hands-on learning that helps little ones build confidence, curiosity and a love of learning.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-call" href="tel:+17868010634">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          Call (786) 801-0634
+        </a>
+        <a class="btn btn-text" href="sms:+17868010634">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg>
+          Send a Text
+        </a>
+      </div>
+      <div class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        Call or text to ask about programs and availability
+      </div>
+    </div>
+
+    <svg class="hero-art" viewBox="0 0 400 340" role="img" aria-label="Colorful illustration of building blocks, a book, a pencil and a sun">
+      <circle cx="320" cy="70" r="40" fill="#ffc83d"/>
+      <g stroke="#ffc83d" stroke-width="6" stroke-linecap="round">
+        <line x1="320" y1="10" x2="320" y2="20"/><line x1="380" y1="70" x2="370" y2="70"/>
+        <line x1="362" y1="28" x2="355" y2="35"/><line x1="362" y1="112" x2="355" y2="105"/>
+      </g>
+      <ellipse cx="200" cy="312" rx="180" ry="16" fill="#1f2a5a" opacity=".08"/>
+      <!-- blocks -->
+      <rect x="40" y="200" width="100" height="100" rx="16" fill="#ff6b5b"/>
+      <text x="90" y="272" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="64" fill="#fff">A</text>
+      <rect x="150" y="200" width="100" height="100" rx="16" fill="#1fb5a8"/>
+      <text x="200" y="272" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="64" fill="#fff">B</text>
+      <rect x="95" y="92" width="100" height="100" rx="16" fill="#2c3a78" transform="rotate(-6 145 142)"/>
+      <text x="145" y="166" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="64" fill="#ffc83d" transform="rotate(-6 145 142)">C</text>
+      <!-- book -->
+      <g transform="translate(262 222)">
+        <path d="M0 10 Q 50 -6 100 10 L100 78 Q 50 62 0 78z" fill="#fff" stroke="#1f2a5a" stroke-width="5" stroke-linejoin="round"/>
+        <line x1="50" y1="2" x2="50" y2="70" stroke="#1f2a5a" stroke-width="5"/>
+        <line x1="12" y1="26" x2="38" y2="22" stroke="#ff6b5b" stroke-width="4" stroke-linecap="round"/>
+        <line x1="12" y1="40" x2="38" y2="36" stroke="#1fb5a8" stroke-width="4" stroke-linecap="round"/>
+        <line x1="62" y1="22" x2="88" y2="26" stroke="#ffc83d" stroke-width="4" stroke-linecap="round"/>
+        <line x1="62" y1="36" x2="88" y2="40" stroke="#ff6b5b" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- pencil -->
+      <g transform="rotate(35 290 150)">
+        <rect x="230" y="138" width="110" height="24" rx="4" fill="#ffc83d" stroke="#1f2a5a" stroke-width="4"/>
+        <rect x="222" y="138" width="16" height="24" rx="3" fill="#ff6b5b" stroke="#1f2a5a" stroke-width="4"/>
+        <path d="M340 138 L366 150 L340 162z" fill="#ffe9c2" stroke="#1f2a5a" stroke-width="4" stroke-linejoin="round"/>
+      </g>
+      <!-- stars -->
+      <path d="M50 70 l6 14 15 1-11 10 4 15-14-8-14 8 4-15-11-10 15-1z" fill="#1fb5a8"/>
+      <circle cx="250" cy="60" r="8" fill="#ff6b5b"/>
+      <circle cx="30" cy="160" r="6" fill="#ffc83d"/>
+    </svg>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Our Services</div>
+      <h2>Learning that feels like play</h2>
+      <p>We help children build the skills they need for school and for life, in a warm and encouraging setting.</p>
+    </div>
+    <div class="grid cols">
+      <div class="card c1">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></div>
+        <h3>Child Care</h3>
+        <p>A safe, nurturing space where children feel cared for, comfortable and happy.</p>
+      </div>
+      <div class="card c2">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg></div>
+        <h3>Early Learning</h3>
+        <p>Letters, numbers, shapes and colors, introduced through fun, hands-on activities.</p>
+      </div>
+      <div class="card c3">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+        <h3>School Readiness</h3>
+        <p>Building listening, focus and routines so kids feel ready for the classroom.</p>
+      </div>
+      <div class="card c4">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 0 0 0 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2A5.5 5.5 0 0 0 22 11c0-5-4.5-9-10-9z"/></svg></div>
+        <h3>Creative Play</h3>
+        <p>Art, music, stories and play that spark imagination and help kids make friends.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Why Families Choose Us</div>
+      <h2>Care you can feel good about</h2>
+      <p>Every child is different. We meet them where they are and help them shine.</p>
+    </div>
+    <div class="grid why-grid">
+      <div class="why-item">
+        <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+        <div><h3>Warm &amp; welcoming</h3><p>A friendly, family-style atmosphere where children feel at home.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+        <div><h3>Learning through play</h3><p>Kids learn best when they're having fun, so we keep it hands-on and joyful.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg></div>
+        <div><h3>Easy to reach</h3><p>Questions? Just call or text. We're happy to talk with parents.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h3>Local to Miami</h3><p>Part of the neighborhood, serving families right here in Miami.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section id="area">
+  <div class="wrap">
+    <div class="area-box">
+      <div class="area-info">
+        <div class="sec-head" style="text-align:left;margin:0 0 6px"><div class="kicker">Where We Are</div></div>
+        <h2>Serving Miami families</h2>
+        <p>Proudly serving families in Miami's 33155 area and nearby neighborhoods.</p>
+        <div class="addr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>7100 SW 16th St<br>Miami, FL 33155</div>
+        </div>
+      </div>
+      <div class="map-art" aria-hidden="true">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+          <g stroke="#fff" stroke-width="14" fill="none" opacity=".9">
+            <path d="M-10 90 H410"/><path d="M-10 200 H410"/>
+            <path d="M120 -10 V310"/><path d="M290 -10 V310"/>
+          </g>
+          <g stroke="#fff" stroke-width="5" fill="none" opacity=".7">
+            <path d="M-10 145 H410"/><path d="M205 -10 V310"/><path d="M40 -10 V310"/>
+          </g>
+          <rect x="140" y="105" width="50" height="30" rx="6" fill="#bfe9e4"/>
+          <rect x="225" y="150" width="50" height="38" rx="6" fill="#cfe0ff"/>
+          <rect x="60" y="215" width="44" height="40" rx="6" fill="#ffe3a3" opacity=".8"/>
+          <circle cx="205" cy="145" r="44" fill="#ff6b5b" opacity=".15"/>
+          <path d="M205 160c-14-16-22-27-22-38a22 22 0 0 1 44 0c0 11-8 22-22 38z" fill="#ff6b5b"/>
+          <circle cx="205" cy="121" r="8" fill="#fff"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <div class="sec-head" style="margin-bottom:4px"><div class="kicker">Get In Touch</div></div>
+      <h2>Let's talk about your child</h2>
+      <p>Call or text to ask about programs, availability, or to plan a visit.</p>
+      <a class="phone-big" href="tel:+17868010634">(786) 801-0634</a>
+      <div class="contact-btns">
+        <a class="btn btn-call btn-block" href="tel:+17868010634">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          Call Now
+        </a>
+        <a class="btn btn-text btn-block" href="sms:+17868010634">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg>
+          Send a Text
+        </a>
+        <a class="btn btn-mail btn-block" href="mailto:littlefootstep@bellsouth.net">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg>
+          Email Us
+        </a>
+      </div>
+      <div class="email-line">or write to <a href="mailto:littlefootstep@bellsouth.net">littlefootstep@bellsouth.net</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-name">The Kids Learning Academy</div>
+    <div>7100 SW 16th St, Miami, FL 33155</div>
+    <div style="margin-top:6px"><a href="tel:+17868010634">(786) 801-0634</a></div>
+    <small>&copy; <span id="yr">2026</span> The Kids Learning Academy</small>
+  </div>
+</footer>
+
+<div class="sticky-call">
+  <a class="btn btn-call" href="tel:+17868010634">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+    Call Now
+  </a>
+  <a class="btn btn-text" href="sms:+17868010634" aria-label="Send a text">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg>
+    Text
+  </a>
+</div>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
