@@ -37,14 +37,13 @@ a{color:inherit}
 /* header */
 header.top{background:#fff;border-bottom:1px solid #f0ead8;position:sticky;top:0;z-index:20}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
 .brand-mark{width:42px;height:42px;flex:none}
 .brand-name{font-family:'Baloo 2';font-weight:800;font-size:19px;color:var(--navy);line-height:1.05}
 .brand-name span{display:block;font-family:'Nunito';font-weight:700;font-size:12px;color:var(--teal);letter-spacing:.5px;text-transform:uppercase}
-.head-call{display:none}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:999px;padding:16px 26px;font-size:18px;transition:transform .15s ease,box-shadow .15s ease;border:0;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:999px;padding:16px 26px;font-size:18px;transition:transform .15s ease,box-shadow .15s ease;border:0;cursor:pointer;white-space:nowrap}
 .btn:active{transform:scale(.98)}
 .btn svg{width:22px;height:22px;flex:none}
 .btn-call{background:var(--coral);color:#fff;box-shadow:0 8px 20px rgba(255,107,91,.35)}
@@ -53,6 +52,7 @@ header.top{background:#fff;border-bottom:1px solid #f0ead8;position:sticky;top:0
 .btn-text:hover{background:var(--navy);color:#fff}
 .btn-mail{background:var(--teal);color:#fff}
 .btn-block{width:100%}
+.btn.head-call{display:none}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff7e0 0%,var(--cream) 100%);padding:44px 0 60px}
@@ -62,9 +62,10 @@ header.top{background:#fff;border-bottom:1px solid #f0ead8;position:sticky;top:0
 .hero h1{font-size:40px;font-weight:800;margin-bottom:14px}
 .hero h1 .hl{color:var(--coral)}
 .hero p.lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:26px}
-.hero-ctas{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.hero-ctas{display:flex;flex-direction:column;flex-wrap:wrap;gap:12px;max-width:420px}
+.hero-ctas .btn{flex:0 0 auto}
 .hero-note{margin-top:14px;font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
-.hero-note svg{width:18px;height:18px;color:var(--teal)}
+.hero-note svg{width:18px;height:18px;color:var(--teal);flex:none}
 .hero-art{max-width:440px;margin:0 auto;width:100%}
 .blob{position:absolute;border-radius:50%;z-index:1;opacity:.55}
 .b1{width:220px;height:220px;background:var(--sun);top:-80px;right:-70px}
@@ -116,7 +117,7 @@ section{padding:64px 0}
 .contact-card{background:#fff;border-radius:28px;box-shadow:var(--shadow);padding:32px 24px;text-align:center;max-width:640px;margin:0 auto}
 .contact-card h2{font-size:32px;margin-bottom:8px}
 .contact-card p{color:var(--muted);margin-bottom:22px}
-.phone-big{display:block;font-family:'Baloo 2';font-weight:800;font-size:34px;color:var(--navy);text-decoration:none;margin-bottom:20px}
+.phone-big{display:block;font-family:'Baloo 2';font-weight:800;font-size:34px;color:var(--navy);text-decoration:none;margin-bottom:20px;white-space:nowrap}
 .contact-btns{display:grid;gap:12px}
 .email-line{margin-top:18px;font-size:15px;color:var(--muted);word-break:break-all}
 .email-line a{color:var(--navy-2);font-weight:700}
@@ -133,14 +134,14 @@ footer small{display:block;margin-top:12px;opacity:.7}
 
 @media (min-width:700px){
   .grid.cols{grid-template-columns:repeat(2,1fr)}
-  .hero-ctas{flex-direction:row}
+  .hero-ctas{flex-direction:row;max-width:none}
   .contact-btns{grid-template-columns:1fr 1fr}
   .contact-btns .btn-mail{grid-column:1 / -1}
 }
 @media (min-width:960px){
   body{padding-bottom:0}
   .sticky-call{display:none}
-  .head-call{display:inline-flex;padding:11px 20px;font-size:16px}
+  .btn.head-call{display:inline-flex;padding:11px 20px;font-size:16px;flex:none}
   .hero{padding:72px 0 90px}
   .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
   .hero h1{font-size:58px}
@@ -155,11 +156,11 @@ footer small{display:block;margin-top:12px;opacity:.7}
 </head>
 <body>
 
-<div class="preview">Free preview website made for <strong>The Kids Learning Academy</strong>. Like it? It can be yours.</div>
+<div class="preview" id="top">Free preview website made for <strong>The Kids Learning Academy</strong>. Like it? It can be yours.</div>
 
 <header class="top">
   <div class="wrap">
-    <a href="#" class="brand" aria-label="The Kids Learning Academy home">
+    <a href="#top" class="brand" aria-label="The Kids Learning Academy home">
       <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
         <rect x="2" y="2" width="44" height="44" rx="14" fill="#1f2a5a"/>
         <rect x="9" y="25" width="13" height="13" rx="3" fill="#ff6b5b"/>
@@ -207,14 +208,12 @@ footer small{display:block;margin-top:12px;opacity:.7}
         <line x1="362" y1="28" x2="355" y2="35"/><line x1="362" y1="112" x2="355" y2="105"/>
       </g>
       <ellipse cx="200" cy="312" rx="180" ry="16" fill="#1f2a5a" opacity=".08"/>
-      <!-- blocks -->
       <rect x="40" y="200" width="100" height="100" rx="16" fill="#ff6b5b"/>
       <text x="90" y="272" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="64" fill="#fff">A</text>
       <rect x="150" y="200" width="100" height="100" rx="16" fill="#1fb5a8"/>
       <text x="200" y="272" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="64" fill="#fff">B</text>
       <rect x="95" y="92" width="100" height="100" rx="16" fill="#2c3a78" transform="rotate(-6 145 142)"/>
       <text x="145" y="166" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="64" fill="#ffc83d" transform="rotate(-6 145 142)">C</text>
-      <!-- book -->
       <g transform="translate(262 222)">
         <path d="M0 10 Q 50 -6 100 10 L100 78 Q 50 62 0 78z" fill="#fff" stroke="#1f2a5a" stroke-width="5" stroke-linejoin="round"/>
         <line x1="50" y1="2" x2="50" y2="70" stroke="#1f2a5a" stroke-width="5"/>
@@ -223,13 +222,11 @@ footer small{display:block;margin-top:12px;opacity:.7}
         <line x1="62" y1="22" x2="88" y2="26" stroke="#ffc83d" stroke-width="4" stroke-linecap="round"/>
         <line x1="62" y1="36" x2="88" y2="40" stroke="#ff6b5b" stroke-width="4" stroke-linecap="round"/>
       </g>
-      <!-- pencil -->
       <g transform="rotate(35 290 150)">
         <rect x="230" y="138" width="110" height="24" rx="4" fill="#ffc83d" stroke="#1f2a5a" stroke-width="4"/>
         <rect x="222" y="138" width="16" height="24" rx="3" fill="#ff6b5b" stroke="#1f2a5a" stroke-width="4"/>
         <path d="M340 138 L366 150 L340 162z" fill="#ffe9c2" stroke="#1f2a5a" stroke-width="4" stroke-linejoin="round"/>
       </g>
-      <!-- stars -->
       <path d="M50 70 l6 14 15 1-11 10 4 15-14-8-14 8 4-15-11-10 15-1z" fill="#1fb5a8"/>
       <circle cx="250" cy="60" r="8" fill="#ff6b5b"/>
       <circle cx="30" cy="160" r="6" fill="#ffc83d"/>
@@ -262,7 +259,7 @@ footer small{display:block;margin-top:12px;opacity:.7}
         <p>Building listening, focus and routines so kids feel ready for the classroom.</p>
       </div>
       <div class="card c4">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 0 0 0 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2A5.5 5.5 0 0 0 22 11c0-5-4.5-9-10-9z"/></svg></div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 0 0 0 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.700 1.7-1.7h2A5.5 5.5 0 0 0 22 11c0-5-4.5-9-10-9z"/></svg></div>
         <h3>Creative Play</h3>
         <p>Art, music, stories and play that spark imagination and help kids make friends.</p>
       </div>
