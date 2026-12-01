@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NU World Learning Center | Coral Way, Miami | (305) 640-8799</title>
+<meta name="description" content="NU World Learning Center on Coral Way in Miami. A warm, welcoming place for learners to grow. Call (305) 640-8799.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#16244a;--navy-2:#1f3266;--ink:#1b2236;--muted:#5a6380;
+  --sun:#ffc533;--coral:#ff6f59;--sky:#e9f0ff;--cream:#fffaf0;--line:#e3e7f2;--white:#fff;
+  --r:18px;--shadow:0 10px 30px rgba(22,36,74,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--navy)}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* preview banner */
+.preview{background:var(--navy);color:#dfe6ff;font-size:13px;text-align:center;padding:8px 14px;letter-spacing:.01em}
+.preview strong{color:var(--sun);font-weight:600}
+@media (max-width:380px){.preview{font-size:12px}}
+
+/* header */
+header.top{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo{width:40px;height:40px;border-radius:12px;background:var(--navy);display:grid;place-items:center;flex:none}
+.brand span{font-family:Fraunces,serif;font-weight:700;color:var(--navy);font-size:17px;line-height:1.1}
+.brand small{display:block;font-family:Inter,sans-serif;font-weight:500;font-size:12px;color:var(--muted)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:700;border-radius:999px;padding:15px 24px;font-size:17px;transition:transform .15s ease,box-shadow .15s ease;min-height:52px}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{flex:none}
+.btn-call{background:var(--coral);color:#fff;box-shadow:0 8px 22px rgba(255,111,89,.35)}
+.btn-ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn-sm{padding:10px 16px;font-size:15px;min-height:44px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn-row .btn{flex:1 1 260px;max-width:340px}
+.top .btn-sm .lbl{display:none}
+
+/* hero */
+.hero{background:var(--cream);position:relative;overflow:hidden;padding:48px 0 64px}
+.hero .wrap{display:grid;gap:36px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--navy);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.hero h1{font-size:clamp(34px,8vw,58px);margin:16px 0 14px}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:560px;margin-bottom:26px}
+.hero .meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:15px}
+.hero .meta span{display:inline-flex;align-items:center;gap:6px}
+.blob1{position:absolute;width:420px;height:420px;border-radius:50%;background:var(--sun);opacity:.35;right:-160px;top:-140px}
+.blob2{position:absolute;width:260px;height:260px;border-radius:50%;background:var(--sky);left:-110px;bottom:-120px}
+.art{display:none}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{max-width:640px;margin-bottom:34px}
+.kicker{color:var(--coral);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(28px,5vw,40px);margin:8px 0 10px}
+.sec-head p{color:var(--muted);font-size:17px}
+
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)}
+.card h3{font-size:20px;margin:14px 0 6px}
+.card p{color:var(--muted);font-size:15.5px}
+.ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--sky);color:var(--navy)}
+.ico.y{background:#fff3cf}
+.ico.c{background:#ffe5e0;color:#c8402c}
+
+.why{background:var(--navy);color:#dfe6ff}
+.why h2{color:#fff}
+.why .sec-head p{color:#b9c4e6}
+.why-item{display:flex;gap:16px;align-items:flex-start;background:var(--navy-2);border-radius:var(--r);padding:22px}
+.why-item h3{color:#fff;font-size:19px;margin-bottom:4px}
+.why-item p{color:#b9c4e6;font-size:15.5px}
+.check{flex:none;width:40px;height:40px;border-radius:50%;background:var(--sun);display:grid;place-items:center;color:var(--navy)}
+
+.area{background:var(--sky)}
+.area-box{display:grid;gap:22px;align-items:center}
+.addr{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.addr h3{font-size:22px;margin-bottom:8px}
+.addr p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;color:var(--navy)}
+.map-link{display:inline-flex;margin-top:14px;font-weight:700;color:var(--coral);text-decoration:none}
+
+.contact{background:var(--cream)}
+.contact-card{background:#fff;border-radius:24px;padding:32px 22px;box-shadow:var(--shadow);border:1px solid var(--line);text-align:center}
+.contact-card h2{font-size:clamp(28px,5vw,40px);margin-bottom:10px}
+.contact-card p{color:var(--muted);font-size:17px;max-width:520px;margin:0 auto 24px}
+.contact-card .btn-row{justify-content:center}
+.email{display:inline-block;margin-top:22px;font-weight:600;color:var(--navy);word-break:break-all}
+
+footer{background:var(--navy);color:#b9c4e6;padding:34px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+footer strong{color:#fff;font-family:Fraunces,serif;font-size:18px}
+footer a{color:var(--sun);text-decoration:none;font-weight:700;white-space:nowrap}
+
+/* sticky mobile call bar */
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex}
+.callbar .btn{flex:1;max-width:none}
+body{padding-bottom:84px}
+
+@media (min-width:640px){
+  .grid.g3{grid-template-columns:repeat(2,1fr)}
+  .grid.g2{grid-template-columns:repeat(2,1fr)}
+  .top .btn-sm .lbl{display:inline}
+  .contact-card{padding:48px}
+}
+@media (min-width:960px){
+  .grid.g3{grid-template-columns:repeat(3,1fr)}
+  .hero{padding:72px 0 88px}
+  .hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center}
+  .art{display:block}
+  .area-box{grid-template-columns:1fr 1fr}
+  .callbar{display:none}
+  body{padding-bottom:0}
+  section{padding:88px 0}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="preview">Free preview website made for <strong>NU World Learning&nbsp;Center</strong>. Like it? It can be&nbsp;yours.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <div class="logo" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>
+      </div>
+      <span>NU World<small>Learning Center · Miami</small></span>
+    </a>
+    <a class="btn btn-call btn-sm" href="tel:+13056408799" aria-label="Call (305) 640-8799">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="lbl">(305) 640-8799</span><span class="sr">Call</span>
+    </a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="blob1"></div><div class="blob2"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Coral Way · Miami, FL</span>
+      <h1>Helping every learner <em>grow with confidence.</em></h1>
+      <p class="lead">NU World Learning Center is a warm, welcoming place for learners to grow, right here in Miami. Give us a call to find out more.</p>
+      <div class="btn-row">
+        <a class="btn btn-call" href="tel:+13056408799">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (305) 640-8799
+        </a>
+        <a class="btn btn-ghost" href="#services">See Our Services</a>
+      </div>
+      <div class="meta">
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff6f59" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>2100 Coral Way, Suite 402</span>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 360" width="100%">
+        <rect x="40" y="40" width="320" height="280" rx="36" fill="#16244a"/>
+        <circle cx="300" cy="96" r="34" fill="#ffc533"/>
+        <path d="M110 230 L200 190 L290 230 L290 290 L200 260 L110 290 Z" fill="#fff"/>
+        <path d="M200 190 V260" stroke="#16244a" stroke-width="8"/>
+        <path d="M80 140 l100-46 100 46-100 46z" fill="#ff6f59"/>
+        <path d="M120 158v34c34 22 86 22 120 0v-34" fill="none" stroke="#ff6f59" stroke-width="12" stroke-linecap="round"/>
+        <path d="M280 140v52" stroke="#ffc533" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="280" cy="200" r="9" fill="#ffc533"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Services</span>
+      <h2>A place where learners can grow</h2>
+      <p>Call us to talk about what's a good fit for your family.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 14c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/></svg></div>
+        <h3>Learning &amp; Growth</h3>
+        <p>Building skills step by step, at a comfortable pace.</p>
+      </div>
+      <div class="card">
+        <div class="ico y"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16244a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div>
+        <h3>Creative Activities</h3>
+        <p>Activities that spark curiosity and imagination.</p>
+      </div>
+      <div class="card">
+        <div class="ico c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></div>
+        <h3>Personal Attention</h3>
+        <p>Support shaped around each learner.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 17.5s-3-1.8-3-3.6a1.5 1.5 0 0 1 3-.6 1.5 1.5 0 0 1 3 .6c0 1.8-3 3.6-3 3.6z"/></svg></div>
+        <h3>A Warm, Welcoming Space</h3>
+        <p>A friendly environment where learners feel at home.</p>
+      </div>
+      <div class="card">
+        <div class="ico y"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16244a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+        <h3>Family-Friendly Communication</h3>
+        <p>Easy to reach by phone or email with your questions.</p>
+      </div>
+      <div class="card">
+        <div class="ico c"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Convenient Location</h3>
+        <p>Right on Coral Way, easy to reach from around Miami.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" style="color:var(--sun)">Why families call us</span>
+      <h2>A friendly place to learn</h2>
+      <p>A local learning center with a warm, personal feel.</p>
+    </div>
+    <div class="grid g2">
+      <div class="why-item"><div class="check"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div><div><h3>Encouraging atmosphere</h3><p>A positive setting where learners can build confidence.</p></div></div>
+      <div class="why-item"><div class="check"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div><div><h3>Every learner matters</h3><p>Each learner is different, and that's something to celebrate.</p></div></div>
+      <div class="why-item"><div class="check"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div><div><h3>Local to Miami</h3><p>Right on Coral Way, easy to reach for families across the area.</p></div></div>
+      <div class="why-item"><div class="check"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div><div><h3>Easy to reach</h3><p>A quick phone call or email is all it takes to get started.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap area-box">
+    <div class="sec-head" style="margin-bottom:0">
+      <span class="kicker">Location &amp; area</span>
+      <h2>Serving Miami families</h2>
+      <p>You'll find us on Coral Way, welcoming families from around Miami.</p>
+      <div class="chips"><span class="chip">Miami</span><span class="chip">Coral Way</span><span class="chip">Miami-Dade</span></div>
+    </div>
+    <div class="addr">
+      <h3>NU World Learning Center</h3>
+      <p>2100 Coral Way, Suite 402<br>Miami, FL 33145</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=2100+Coral+Way+Suite+402+Miami+FL+33145" target="_blank" rel="noopener">Get directions →</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <span class="kicker">Contact</span>
+      <h2>Let's talk about your learner</h2>
+      <p>Call us today. We're happy to answer your questions.</p>
+      <div class="btn-row">
+        <a class="btn btn-call" href="tel:+13056408799">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (305) 640-8799
+        </a>
+        <a class="btn btn-ghost" href="sms:+13056408799">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+          Send a Text
+        </a>
+      </div>
+      <a class="email" href="mailto:raphael@nuworldlearningcenter.com">raphael@nuworldlearningcenter.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>NU World Learning Center</strong><br>2100 Coral Way, Suite 402, Miami, FL 33145</div>
+    <a href="tel:+13056408799">(305) 640-8799</a>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+13056408799">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call (305) 640-8799
+  </a>
+</div>
+
+</body>
+</html>
