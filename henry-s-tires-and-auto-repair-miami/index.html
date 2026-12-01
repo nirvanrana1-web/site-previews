@@ -89,7 +89,7 @@ h2{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:36
 /* why */
 .why-grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:34px}
 .why{display:flex;gap:16px}
-.why .num{flex:0 0 46px;height:46px;border-radius:50%;border:3px solid var(--red);display:flex;align-items:center;justify-content:center;color:var(--red)}
+.why .num{flex:0 0 46px;width:46px;height:46px;border-radius:50%;border:3px solid var(--red);display:flex;align-items:center;justify-content:center;color:var(--red)}
 .why .num svg{width:22px;height:22px}
 .why h3{font-size:18px;font-weight:700;margin-bottom:4px}
 .why p{color:var(--muted);font-size:15px}
@@ -153,6 +153,7 @@ footer{background:var(--ink);color:#aab0bb;padding:34px 0 96px;font-size:14px}
   .grid{grid-template-columns:repeat(3,1fr)}
   .why-grid{grid-template-columns:repeat(4,1fr)}
   .why{flex-direction:column}
+  .why .num{flex:0 0 46px;width:46px;height:46px;align-self:flex-start}
   .area-box{grid-template-columns:1fr 1.1fr}
   .sticky{display:none}
   footer{padding-bottom:34px}
@@ -180,7 +181,7 @@ footer{background:var(--ink);color:#aab0bb;padding:34px 0 96px;font-size:14px}
       <a href="#contact">Contact</a>
     </nav>
     <a href="tel:+13053261060" class="btn btn-red head-call">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.700.7a2 2 0 0 1 1.700 2z"/></svg>
       (305) 326-1060
     </a>
     <a href="tel:+13053261060" class="head-icon" aria-label="Call (305) 326-1060">
@@ -337,7 +338,7 @@ footer{background:var(--ink);color:#aab0bb;padding:34px 0 96px;font-size:14px}
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>Car Trouble? Call Henry's.</h2>
+    <h2>Car Trouble? Call&nbsp;Henry's.</h2>
     <p class="sub">Tell us what's going on with your car and we'll take it from there.</p>
     <div class="cta-row">
       <a href="tel:+13053261060" class="btn btn-white">
