@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Guidi's MB Shop | Auto Repair in Miami, FL | (786) 516-0401</title>
+<meta name="description" content="Guidi's MB Shop – automotive repair at 1240 SW 70th Ave, Miami, FL 33144. Call (786) 516-0401.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14171c;
+  --graphite:#1d2229;
+  --steel:#2a313b;
+  --line:#e3e6ea;
+  --muted:#5b6470;
+  --bg:#f5f6f8;
+  --red:#d7261e;
+  --red-dk:#b01d16;
+  --amber:#ffb020;
+  --white:#fff;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+a{color:inherit}
+svg{display:block}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.05;letter-spacing:.2px}
+
+/* Preview banner */
+.preview{background:var(--amber);color:#2a1d00;text-align:center;font-size:12.5px;font-weight:600;padding:7px 12px;line-height:1.4}
+@media(min-width:600px){.preview{font-size:13.5px}}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:700;font-size:17px;border-radius:12px;padding:15px 22px;min-height:54px;transition:transform .15s,background .15s,box-shadow .15s;border:2px solid transparent;flex-shrink:0}
+.btn svg{width:20px;height:20px;flex-shrink:0}
+.btn-call{background:var(--red);color:#fff;box-shadow:0 8px 22px rgba(215,38,30,.35)}
+.btn-call:hover{background:var(--red-dk);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--steel)}
+.btn-row{display:flex;flex-direction:column;gap:12px;width:100%}
+.btn-row .btn{width:100%}
+@media(min-width:560px){
+  .btn-row{flex-direction:row;flex-wrap:wrap;width:auto}
+  .btn-row .btn{width:auto}
+}
+
+/* Header */
+header{background:var(--graphite);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo-mark{width:40px;height:40px;flex-shrink:0;border-radius:10px;background:var(--red);display:grid;place-items:center}
+.logo-mark svg{width:24px;height:24px}
+.logo-name{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;letter-spacing:.5px;text-transform:uppercase;line-height:1}
+.logo-name small{display:block;font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:1.6px;color:#aab2bd;margin-top:3px}
+.btn.head-call{display:none}
+.head-tap{display:inline-flex;width:46px;height:46px;flex-shrink:0;border-radius:12px;background:var(--red);align-items:center;justify-content:center}
+.head-tap svg{width:22px;height:22px}
+@media(min-width:760px){
+  .btn.head-call{display:inline-flex;padding:11px 18px;min-height:46px;font-size:16px}
+  .head-tap{display:none}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 400px at 85% -10%,rgba(215,38,30,.22),transparent 60%),
+  linear-gradient(180deg,var(--graphite),var(--ink));color:#fff}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(135deg,var(--amber) 0 18px,var(--ink) 18px 36px);opacity:.9}
+.hero-in{position:relative;z-index:1;padding-top:46px;padding-bottom:58px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--amber)}
+.kicker::before{content:"";width:22px;height:3px;background:currentColor;border-radius:2px}
+.hero h1{font-size:52px;font-weight:800;text-transform:uppercase;margin:14px 0 12px}
+.hero h1 span{color:var(--red)}
+.promise{font-size:20px;font-weight:600;color:#fff;max-width:560px}
+.hero p.sub{color:#c4cad3;margin:12px 0 26px;max-width:540px;font-size:16.5px}
+.call-note{margin-top:16px;color:#aab2bd;font-size:14.5px;display:flex;align-items:center;gap:8px}
+.call-note svg{width:18px;height:18px;flex-shrink:0;color:var(--amber)}
+.hero-art{display:none}
+@media(min-width:760px){
+  .hero-in{padding-top:80px;padding-bottom:92px}
+  .hero h1{font-size:84px}
+  .promise{font-size:23px}
+}
+@media(min-width:1200px){
+  .hero-art{display:block;position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:440px;height:440px;color:#fff;opacity:.06;z-index:0;pointer-events:none}
+}
+
+/* Sections */
+section{padding-top:64px;padding-bottom:64px}
+.sec-head{max-width:640px;margin-bottom:34px}
+.sec-head .kicker{color:var(--red)}
+.sec-head h2{font-size:40px;font-weight:800;text-transform:uppercase;margin-top:10px}
+.sec-head p{color:var(--muted);margin-top:10px;font-size:17px}
+@media(min-width:760px){
+  section{padding-top:88px;padding-bottom:88px}
+  .sec-head h2{font-size:50px}
+}
+
+/* Services */
+.services{background:var(--bg)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr;gap:20px}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;gap:18px;align-items:flex-start;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 14px 34px rgba(20,23,28,.08);transform:translateY(-2px)}
+.ico{width:60px;height:60px;min-width:60px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;border:3px solid var(--red)}
+.ico svg{width:32px;height:32px}
+.card h3{font-size:26px;font-weight:700;text-transform:uppercase;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15.5px}
+
+/* Why */
+.why-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:700px){.why-grid{grid-template-columns:1fr 1fr;gap:20px}}
+@media(min-width:960px){.why-grid{grid-template-columns:repeat(4,1fr)}}
+.why{border-top:4px solid var(--red);background:#fff;border-radius:0 0 var(--radius) var(--radius);padding:22px 20px;box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line) inset;display:flex;gap:14px;align-items:flex-start}
+@media(min-width:960px){.why{flex-direction:column}}
+.why .ico-sm{width:46px;height:46px;min-width:46px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:rgba(215,38,30,.1);color:var(--red);display:grid;place-items:center}
+.why .ico-sm svg{width:24px;height:24px}
+.why h3{font-size:22px;text-transform:uppercase;margin-bottom:4px}
+.why p{color:var(--muted);font-size:15px}
+
+/* Area */
+.area{background:var(--graphite);color:#fff}
+.area .sec-head .kicker{color:var(--amber)}
+.area .sec-head p{color:#c4cad3}
+.area-grid{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:860px){.area-grid{grid-template-columns:1.1fr 1fr;gap:28px}}
+.panel{background:var(--steel);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 16px;font-weight:600}
+.chip svg{width:16px;height:16px;color:var(--amber);flex-shrink:0}
+.info-row{display:flex;gap:14px;align-items:flex-start}
+.info-row + .info-row{margin-top:18px}
+.info-ico{width:44px;height:44px;min-width:44px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center}
+.info-ico svg{width:22px;height:22px}
+.info-row .lbl{font-size:12.5px;letter-spacing:1.4px;text-transform:uppercase;color:#aab2bd;font-weight:700}
+.info-row .val{font-size:17px;font-weight:600;line-height:1.45}
+.info-row a.val{text-decoration:none}
+.info-row a.val:hover{color:var(--amber)}
+.panel h3{font-size:24px;text-transform:uppercase}
+
+/* Contact */
+.contact{background:var(--bg)}
+.contact-box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 22px;display:grid;grid-template-columns:1fr;gap:26px;box-shadow:0 20px 50px rgba(20,23,28,.06)}
+@media(min-width:900px){.contact-box{grid-template-columns:1.2fr 1fr;padding:44px;align-items:center}}
+.contact-box h2{font-size:40px;font-weight:800;text-transform:uppercase;margin-top:10px}
+.contact-box .kicker{color:var(--red)}
+.contact-box p{color:var(--muted);margin-top:10px;font-size:17px}
+.contact-actions{display:flex;flex-direction:column;gap:12px}
+.contact-actions .btn{width:100%}
+.btn-outline{background:#fff;color:var(--ink);border-color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+.email-link{display:flex;align-items:center;gap:14px;text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:0}
+.email-link:hover{border-color:var(--ink)}
+.email-link .info-ico{width:40px;height:40px;min-width:40px}
+.email-link .info-ico svg{width:20px;height:20px}
+.email-text{min-width:0}
+.email-text strong{display:block;font-size:16px}
+.email-text span{display:block;font-size:14px;color:var(--muted);word-break:normal;overflow-wrap:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Footer */
+footer{background:var(--ink);color:#aab2bd;font-size:14.5px}
+.foot{display:flex;flex-direction:column;gap:14px;padding-top:30px;padding-bottom:30px}
+.foot strong{color:#fff;font-family:"Barlow Condensed",sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:.5px}
+.foot a{color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+@media(min-width:760px){.foot{flex-direction:row;justify-content:space-between;align-items:center}}
+
+/* Mobile sticky call */
+.sticky-call{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex}
+.sticky-call .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+body{padding-bottom:84px}
+@media(min-width:760px){.sticky-call{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="preview">Free preview website made for Guidi's MB&nbsp;Shop. Like it? It can be&nbsp;yours.</div>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#top" aria-label="Guidi's MB Shop home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.6 2.6l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.4-.4-.4-2.4z"/></svg>
+      </span>
+      <span class="logo-name">Guidi's MB Shop<small>Auto Repair · Miami</small></span>
+    </a>
+    <a class="btn btn-call head-call" href="tel:+17865160401">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      (786) 516-0401
+    </a>
+    <a class="head-tap" href="tel:+17865160401" aria-label="Call Guidi's MB Shop">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <svg class="hero-art" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="10" aria-hidden="true">
+      <circle cx="100" cy="100" r="34"/>
+      <path d="M100 18v24M100 158v24M18 100h24M158 100h24M42 42l17 17M141 141l17 17M42 158l17-17M141 59l17-17"/>
+      <circle cx="100" cy="100" r="66"/>
+    </svg>
+    <div class="wrap hero-in">
+      <span class="kicker">Auto repair in Miami</span>
+      <h1>Guidi's <span>MB</span> Shop</h1>
+      <p class="promise">Straightforward auto repair, right here in Miami.</p>
+      <p class="sub">From a warning light to routine upkeep, give us a call and we'll help get your car back on the road.</p>
+      <div class="btn-row">
+        <a class="btn btn-call" href="tel:+17865160401">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (786) 516-0401
+        </a>
+        <a class="btn btn-ghost" href="sms:+17865160401">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Send a Text
+        </a>
+      </div>
+      <p class="call-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        1240 SW 70th Ave, Miami, FL 33144
+      </p>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Our Services</span>
+        <h2>What we can help with</h2>
+        <p>General automotive repair services for drivers in Miami.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <span class="ico" aria-hidden="true">
+            <!-- wrench -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.6 2.6l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.4-.4-.4-2.4z"/></svg>
+          </span>
+          <div>
+            <h3>General Repairs</h3>
+            <p>Everyday mechanical repairs to keep your vehicle running the way it should.</p>
+          </div>
+        </div>
+        <div class="card">
+          <span class="ico" aria-hidden="true">
+            <!-- engine / check engine -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v7M4 12.5h2M6 8h3V6h5v2h2l2 2h2v5h-2l-2 3H9l-3-3V8"/></svg>
+          </span>
+          <div>
+            <h3>Check Engine &amp; Diagnostics</h3>
+            <p>Warning light on or something feels off? We'll help track down the cause.</p>
+          </div>
+        </div>
+        <div class="card">
+          <span class="ico" aria-hidden="true">
+            <!-- brake disc with caliper -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="7.5"/><circle cx="11" cy="13" r="2"/><path d="M15.5 3.5a9 9 0 0 1 5 5.5l-3 1a6 6 0 0 0-3-3.4z" fill="currentColor"/></svg>
+          </span>
+          <div>
+            <h3>Brakes</h3>
+            <p>Squeaks, grinding or a soft pedal: brake service to help you stop with confidence.</p>
+          </div>
+        </div>
+        <div class="card">
+          <span class="ico" aria-hidden="true">
+            <!-- oil can -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h3l2-2h5l2 2 6-3-5 8H6l-3-3z"/><path d="M9 8V6h3M21 15.5c0 1-.7 1.8-1.5 1.8s-1.5-.8-1.5-1.8 1.5-3 1.5-3 1.5 2 1.5 3z"/></svg>
+          </span>
+          <div>
+            <h3>Maintenance</h3>
+            <p>Routine upkeep like oil changes and fluid checks to help your car last.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Choose Us</span>
+        <h2>Why Guidi's MB Shop</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why">
+          <span class="ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <div><h3>Plain Talk</h3><p>Clear, plain-language explanations about your car.</p></div>
+        </div>
+        <div class="why">
+          <span class="ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>
+          <div><h3>Local Shop</h3><p>A neighborhood repair shop right here in Miami.</p></div>
+        </div>
+        <div class="why">
+          <span class="ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div><h3>Easy to Reach</h3><p>One call and we'll talk through what your car needs.</p></div>
+        </div>
+        <div class="why">
+          <span class="ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6l-8.4 8.4a2 2 0 0 1-2.8 0L4 14.4a2 2 0 0 1 0-2.8L12.4 3.2H20v7.6z"/><circle cx="16" cy="7.5" r="1.3"/></svg></span>
+          <div><h3>Friendly Service</h3><p>A friendly, down-to-earth approach to car care.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="area" id="area">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Service Area</span>
+        <h2>Find the shop</h2>
+        <p>Serving drivers in Miami from our shop on SW 70th Ave.</p>
+      </div>
+      <div class="area-grid">
+        <div class="panel">
+          <h3>Where we work</h3>
+          <div class="chips">
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>Miami</span>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="info-row">
+            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <div>
+              <div class="lbl">Address</div>
+              <a class="val" href="https://www.google.com/maps/search/?api=1&query=1240+SW+70th+Ave+Miami+FL+33144" target="_blank" rel="noopener">1240 SW 70th Ave<br>Miami, FL 33144</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div>
+              <div class="lbl">Phone</div>
+              <a class="val" href="tel:+17865160401" style="white-space:nowrap">(786) 516-0401</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <span class="kicker">Contact</span>
+          <h2>Car trouble? Let's talk.</h2>
+          <p>Give Guidi's MB Shop a call to talk through what's going on with your vehicle.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-call" href="tel:+17865160401">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (786) 516-0401
+          </a>
+          <a class="btn btn-outline" href="sms:+17865160401">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Send a Text
+          </a>
+          <a class="email-link" href="mailto:guidismbshopinc@gmail.com">
+            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <span class="email-text"><strong>Email us</strong><span>guidismbshopinc@gmail.com</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <strong>Guidi's MB Shop</strong>
+    <span>1240 SW 70th Ave, Miami, FL 33144</span>
+    <a href="tel:+17865160401">(786) 516-0401</a>
+  </div>
+</footer>
+
+<div class="sticky-call">
+  <a class="btn btn-call" href="tel:+17865160401">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call (786) 516-0401
+  </a>
+</div>
+
+</body>
+</html>
