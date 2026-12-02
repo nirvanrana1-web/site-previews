@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>American Towing East | Towing Service in Miami, FL | (305) 637-5000</title>
+<meta name="description" content="American Towing East: towing service in Miami, FL. Call (305) 637-5000.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14171c;
+  --ink-2:#1d2128;
+  --ink-3:#2a2f38;
+  --amber:#ffb400;
+  --amber-d:#e09e00;
+  --red:#d7362b;
+  --paper:#f6f4ef;
+  --white:#fff;
+  --muted:#5c6270;
+  --line:#e3e0d8;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+svg{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;letter-spacing:.3px}
+
+/* preview banner */
+.preview{background:var(--amber);color:var(--ink);font-size:13px;font-weight:600;text-align:center;padding:7px 14px;line-height:1.4}
+@media (max-width:420px){.preview{font-size:12px}}
+
+/* header */
+header{background:var(--ink);color:var(--white);position:sticky;top:0;z-index:20;border-bottom:3px solid var(--amber)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{width:40px;height:40px;flex-shrink:0;border-radius:10px;background:var(--amber);display:grid;place-items:center}
+.logo-text{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px;text-transform:uppercase;line-height:1}
+.logo-text span{color:var(--amber)}
+nav.links{display:none;gap:26px;font-weight:500;font-size:15px}
+nav.links a{text-decoration:none;color:#d4d7de}
+nav.links a:hover{color:var(--amber)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;border-radius:12px;padding:16px 24px;white-space:nowrap;transition:transform .15s,background .15s,box-shadow .15s;border:2px solid transparent}
+.btn svg{flex-shrink:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-call{background:var(--amber);color:var(--ink);box-shadow:0 8px 24px rgba(255,180,0,.28)}
+.btn-call:hover{background:#ffc22e}
+.btn-ghost{background:transparent;color:var(--white);border-color:#4a505c}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+.btn-dark{background:var(--ink);color:var(--white)}
+.btn.head-call{display:none;padding:10px 18px;font-size:15px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero */
+.hero{background:var(--ink);color:var(--white);position:relative;overflow:hidden}
+.hero-in{position:relative;z-index:1;padding-top:44px;padding-bottom:52px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,180,0,.12);color:var(--amber);border:1px solid rgba(255,180,0,.35);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:1px;padding:6px 12px;border-radius:999px}
+.tag svg{flex-shrink:0}
+.hero h1{font-size:52px;font-weight:800;text-transform:uppercase;margin:18px 0 14px}
+.hero h1 span{color:var(--amber);display:block}
+.hero p.lead{font-size:18px;color:#c9ccd4;max-width:560px;margin-bottom:28px}
+.hero .btn-row .btn{width:100%}
+.call-note{margin-top:16px;font-size:14px;color:#9aa0ad;display:flex;align-items:center;gap:8px}
+.call-note svg{flex-shrink:0}
+.hero-art{display:none}
+.hazard{height:14px;background:repeating-linear-gradient(-45deg,var(--amber) 0 18px,var(--ink) 18px 36px)}
+
+/* sections */
+section{padding-top:64px;padding-bottom:64px}
+.eyebrow{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--red);margin-bottom:8px}
+h2{font-size:40px;font-weight:800;text-transform:uppercase;margin-bottom:12px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:34px;font-size:17px}
+
+/* services */
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;gap:18px;align-items:flex-start}
+.card:hover{border-color:var(--amber);box-shadow:0 10px 30px rgba(20,23,28,.07)}
+.ico{width:64px;height:64px;flex-shrink:0;align-self:flex-start;border-radius:16px;background:var(--ink);display:grid;place-items:center}
+.card h3{font-size:26px;font-weight:700;text-transform:uppercase;margin-bottom:6px}
+.card p{color:var(--muted);font-size:16px}
+
+/* why */
+.why{background:var(--ink-2);color:var(--white)}
+.why .sub{color:#b3b8c3}
+.why .eyebrow{color:var(--amber)}
+.why-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.why-item{display:flex;gap:16px;align-items:flex-start;background:var(--ink-3);border-radius:var(--r);padding:22px}
+.badge{width:52px;height:52px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:var(--amber);display:grid;place-items:center}
+.why-item h3{font-size:22px;font-weight:700;text-transform:uppercase;margin-bottom:4px}
+.why-item p{color:#b3b8c3;font-size:15px}
+
+/* area */
+.area-box{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-weight:600}
+.chip svg{flex-shrink:0}
+.addr{display:flex;gap:14px;align-items:flex-start}
+.addr strong{display:block;font-size:17px}
+.addr span{color:var(--muted)}
+.map-link{display:inline-block;margin-top:6px;font-weight:600;color:var(--red);text-decoration:none}
+.map-link:hover{text-decoration:underline}
+.road{border-radius:12px;background:var(--ink);height:150px;position:relative;overflow:hidden}
+.road::before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;margin-top:-3px;background:repeating-linear-gradient(90deg,var(--amber) 0 34px,transparent 34px 60px)}
+.road .pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-78%)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--white);position:relative}
+.contact .eyebrow{color:var(--amber)}
+.contact .sub{color:#b3b8c3}
+.contact-box{display:grid;grid-template-columns:1fr;gap:28px}
+.contact .btn-row .btn{width:100%}
+.c-list{list-style:none;display:grid;gap:14px}
+.c-list li{display:flex;gap:14px;align-items:center;background:var(--ink-3);border-radius:12px;padding:16px}
+.c-list .badge{align-self:center}
+.c-list small{display:block;color:#9aa0ad;font-size:13px;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+.c-list a,.c-list b{font-weight:600;text-decoration:none;word-break:break-word}
+.c-list a:hover{color:var(--amber)}
+
+footer{background:#0d0f13;color:#9aa0ad;font-size:14px;padding-top:28px;padding-bottom:96px}
+.foot{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.foot b{color:var(--white);font-family:"Barlow Condensed",sans-serif;font-size:20px;text-transform:uppercase;letter-spacing:.5px}
+.foot a{color:var(--amber);font-weight:600;text-decoration:none;white-space:nowrap}
+
+/* sticky mobile call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(20,23,28,.96);padding:10px 14px;border-top:2px solid var(--amber)}
+.callbar .btn{width:100%;padding:14px 18px}
+
+@media (min-width:600px){
+  .hero h1{font-size:68px}
+  .hero .btn-row .btn,.contact .btn-row .btn{width:auto}
+  .grid{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  .wrap{padding-left:32px;padding-right:32px}
+  nav.links{display:flex}
+  .btn.head-call{display:inline-flex}
+  .callbar{display:none}
+  footer{padding-bottom:28px}
+  .foot{flex-direction:row;justify-content:space-between;align-items:center}
+  .hero-in{padding-top:84px;padding-bottom:92px;max-width:1120px}
+  .hero h1{font-size:84px}
+  .hero-text{max-width:600px}
+  .hero-art{display:block;position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:520px;opacity:.13;z-index:0;pointer-events:none}
+  section{padding-top:88px;padding-bottom:88px}
+  h2{font-size:50px}
+  .card{flex-direction:column;padding:30px}
+  .why-grid{grid-template-columns:repeat(4,1fr)}
+  .why-item{flex-direction:column}
+  .area-box{grid-template-columns:1.2fr 1fr;padding:36px}
+  .contact-box{grid-template-columns:1.1fr 1fr;align-items:center}
+}
+</style>
+</head>
+<body>
+
+<div class="preview">Free preview website made for American Towing East. Like it? It can be&nbsp;yours.</div>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#top" aria-label="American Towing East home">
+      <span class="logo-mark">
+        <svg width="26" height="26" viewBox="0 0 48 48" fill="none" stroke="#14171c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 32V22l5-8h9v18"/><path d="M18 26l18-12"/><path d="M36 14v7"/><path d="M36 21a3 3 0 1 1-3 3"/><circle cx="11" cy="35" r="4"/><circle cx="29" cy="35" r="4"/><path d="M18 26h12"/></svg>
+      </span>
+      <span class="logo-text">American Towing <span>East</span></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#area">Service Area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-call head-call" href="tel:+13056375000">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      (305) 637-5000
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <svg class="hero-art" viewBox="0 0 48 48" fill="none" stroke="#ffb400" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 32V22l5-8h9v18"/><path d="M18 26l18-12"/><path d="M36 14v7"/><path d="M36 21a3 3 0 1 1-3 3"/><circle cx="11" cy="35" r="4"/><circle cx="29" cy="35" r="4"/><path d="M18 26h12"/></svg>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <span class="tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Towing in Miami, FL
+      </span>
+      <h1>Stuck on the road? <span>We'll get you moving.</span></h1>
+      <p class="lead">American Towing East offers fast, friendly towing service in Miami. One call and help is on the way to get your vehicle where it needs to go.</p>
+      <div class="btn-row">
+        <a class="btn btn-call" href="tel:+13056375000">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (305) 637-5000
+        </a>
+        <a class="btn btn-ghost" href="sms:+13056375000">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Send a Text
+        </a>
+      </div>
+      <p class="call-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffb400" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Tap to call. Tell us where you are and what you need.
+      </p>
+    </div>
+  </div>
+  <div class="hazard" aria-hidden="true"></div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>Towing services</h2>
+    <p class="sub">Whatever got you stuck, give us a call and we'll talk through how we can help.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ico">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#ffb400" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 32V22l5-8h9v18"/><path d="M18 26l18-12"/><path d="M36 14v7"/><path d="M36 21a3 3 0 1 1-3 3"/><circle cx="11" cy="35" r="4"/><circle cx="29" cy="35" r="4"/><path d="M18 26h12"/></svg>
+        </div>
+        <div>
+          <h3>Local Towing</h3>
+          <p>Towing around Miami to get your car, truck or van where it needs to go.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ico">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#ffb400" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6L44 40H4z"/><path d="M24 18v10"/><path d="M24 34v.5"/></svg>
+        </div>
+        <div>
+          <h3>Breakdown Towing</h3>
+          <p>Car won't start or quit on you mid-drive? Call and we'll help get it off the road.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ico">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#ffb400" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34v-7l5-8h14l6 8h5a3 3 0 0 1 3 3v4"/><circle cx="12" cy="36" r="3.5"/><circle cx="30" cy="36" r="3.5"/><path d="M16 36h10"/><path d="M38 6l1 6"/><path d="M46 12l-6 2"/><path d="M45 4l-4 5"/></svg>
+        </div>
+        <div>
+          <h3>Accident Towing</h3>
+          <p>After a collision, we can help move your vehicle so you can focus on what's next.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ico">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#ffb400" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="38" r="4"/><path d="M13 38h12a7 7 0 0 0 7-7v-8a7 7 0 0 1 7-7h3"/><path d="M38 10l6 6-6 6"/></svg>
+        </div>
+        <div>
+          <h3>Vehicle Transport</h3>
+          <p>Need a vehicle moved from one spot to another? Give us a call to talk it over.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <p class="eyebrow">Why us</p>
+    <h2>Why American Towing East</h2>
+    <p class="sub">When your car won't go, you want a towing company that's easy to reach and easy to deal with.</p>
+    <div class="why-grid">
+      <div class="why-item">
+        <span class="badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <div><h3>Based in Miami</h3><p>A local towing company right here on NW 25th Ave.</p></div>
+      </div>
+      <div class="why-item">
+        <span class="badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+        <div><h3>Fast &amp; Friendly</h3><p>Friendly service when you need a hand on the road.</p></div>
+      </div>
+      <div class="why-item">
+        <span class="badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></span>
+        <div><h3>Plain Talk</h3><p>Clear, plain-language explanations, so you know what to expect.</p></div>
+      </div>
+      <div class="why-item">
+        <span class="badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <div><h3>Easy to Reach</h3><p>One tap to call. You can also reach us by email.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <p class="eyebrow">Service area</p>
+    <h2>Towing in Miami</h2>
+    <p class="sub">Not sure if we can get to you? Call and ask. We'll let you know.</p>
+    <div class="area-box">
+      <div>
+        <div class="addr">
+          <span class="badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div>
+            <strong>2246 NW 25th Ave</strong>
+            <span>Miami, FL 33142</span><br>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=2246+NW+25th+Ave+Miami+FL+33142" target="_blank" rel="noopener">Get directions &rarr;</a>
+          </div>
+        </div>
+        <div class="chips" style="margin-top:22px">
+          <span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d7362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Miami</span>
+        </div>
+      </div>
+      <div class="road" aria-hidden="true">
+        <svg class="pin" width="48" height="48" viewBox="0 0 24 24" fill="#ffb400" stroke="#14171c" stroke-width="1.6" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5" fill="#14171c"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-box">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Need a tow? Call now.</h2>
+      <p class="sub">Tell us where you are and what's going on with your vehicle, and we'll take it from there.</p>
+      <div class="btn-row">
+        <a class="btn btn-call" href="tel:+13056375000">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (305) 637-5000
+        </a>
+        <a class="btn btn-ghost" href="sms:+13056375000">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Send a Text
+        </a>
+      </div>
+    </div>
+    <ul class="c-list">
+      <li>
+        <span class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <div><small>Phone</small><a href="tel:+13056375000" style="white-space:nowrap">(305) 637-5000</a></div>
+      </li>
+      <li>
+        <span class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+        <div><small>Email</small><a href="mailto:americantowing305@gmail.com">americantowing305@gmail.com</a></div>
+      </li>
+      <li>
+        <span class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14171c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <div><small>Address</small><b>2246 NW 25th Ave, Miami, FL 33142</b></div>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <b>American Towing East</b>
+    <span>Towing service in Miami, FL &middot; <a href="tel:+13056375000">(305) 637-5000</a></span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+13056375000">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call (305) 637-5000
+  </a>
+</div>
+
+</body>
+</html>
