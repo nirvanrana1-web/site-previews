@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>South Florida Automotive Repair | Car Repair on SW 45th St, Miami</title>
+<meta name="description" content="South Florida Automotive Repair: friendly car repair at 7301 SW 45th St, Miami, FL. Call (305) 266-7901.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1720;--steel:#18222d;--steel2:#223040;--red:#e5392b;--red-d:#c32d20;--bg:#f4f5f7;--card:#fff;--muted:#5a6572;--line:#e2e5ea;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+svg{display:block}
+.wrap{max-width:1140px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.08;letter-spacing:.2px}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+
+/* preview banner */
+.preview{background:#0a1016;color:#c9d2dc;font-size:12.5px;text-align:center;padding:8px 14px;line-height:1.45}
+.preview strong{color:#fff;font-weight:600}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:700;font-size:17px;border-radius:12px;padding:15px 24px;transition:background .2s,transform .15s,border-color .2s;flex-shrink:0}
+.btn svg{width:20px;height:20px;flex-shrink:0}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 22px rgba(229,57,43,.32)}
+.btn-red:hover{background:var(--red-d)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{border-color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.btns{display:flex;flex-direction:column;gap:12px;width:100%}
+.btns .btn{width:100%}
+@media(min-width:560px){.btns{flex-direction:row;flex-wrap:wrap;width:auto}.btns .btn{width:auto}}
+
+/* header */
+header{background:var(--steel);border-bottom:1px solid rgba(255,255,255,.06);position:sticky;top:0;z-index:20}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;min-width:0}
+.logo-mark{width:40px;height:40px;flex-shrink:0;border-radius:10px;background:var(--red);display:flex;align-items:center;justify-content:center}
+.logo-mark svg{width:24px;height:24px}
+.logo-txt{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:19px;line-height:1.05;text-transform:uppercase;letter-spacing:.5px}
+.logo-txt span{display:block;color:#9fb0c2;font-size:13px;letter-spacing:1.6px}
+.head-call-mini{width:44px;height:44px;flex-shrink:0;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff}
+.head-call-mini svg{width:20px;height:20px}
+.btn.head-call{display:none}
+@media(min-width:960px){
+  .btn.head-call{display:inline-flex;padding:11px 20px;font-size:16px}
+  .head-call-mini{display:none}
+}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--steel) 0%,#121b24 70%);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(-45deg,var(--red) 0 14px,#1a242f 14px 28px)}
+.hero-in{position:relative;z-index:2;padding-top:52px;padding-bottom:64px}
+.hero-copy{max-width:640px}
+.hero .kicker{color:#ff8a7f}
+.hero h1{font-size:44px;text-transform:uppercase;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.promise{font-size:19px;color:#d4dce5;margin-bottom:28px;max-width:540px}
+.call-note{margin-top:16px;font-size:14.5px;color:#9fb0c2}
+.hero-art{display:none}
+@media(min-width:700px){.hero h1{font-size:60px}.hero-in{padding-top:80px;padding-bottom:96px}}
+@media(min-width:1200px){
+  .hero-art{display:block;position:absolute;right:-110px;top:50%;transform:translateY(-50%);width:520px;height:520px;opacity:.07;z-index:1;color:#fff}
+}
+
+/* sections */
+section{padding-top:64px;padding-bottom:64px}
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head h2{font-size:38px;text-transform:uppercase;margin-bottom:10px}
+.sec-head p{color:var(--muted);font-size:17px}
+@media(min-width:700px){section{padding-top:88px;padding-bottom:88px}.sec-head h2{font-size:46px}}
+
+.badge{width:56px;height:56px;flex-shrink:0;align-self:flex-start;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.badge svg{width:30px;height:30px}
+.badge-red{background:#fdeceb;color:var(--red)}
+.badge-dark{background:var(--steel);color:#fff}
+
+/* services */
+.grid{display:grid;gap:16px}
+@media(min-width:640px){.grid-2{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 2px 6px rgba(15,23,32,.04)}
+.card h3{font-size:25px;text-transform:uppercase;margin-bottom:4px}
+.card p{color:var(--muted);font-size:15.5px}
+
+/* why */
+.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;gap:16px}
+@media(min-width:640px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.why-grid{grid-template-columns:repeat(4,1fr)}.why-grid .card{flex-direction:column}}
+.why .card{background:var(--bg);border-color:transparent;box-shadow:none}
+.why .card h3{font-size:23px}
+
+/* location */
+.loc{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.loc{grid-template-columns:1.1fr 1fr;gap:48px}}
+.loc .sec-head{margin-bottom:0}
+.addr{background:var(--steel);color:#fff;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden}
+.addr:before{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;border:22px solid rgba(255,255,255,.04)}
+.addr-row{display:flex;gap:16px;align-items:flex-start}
+.addr-row .badge{background:var(--red);color:#fff}
+.addr-lbl{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#9fb0c2;font-weight:600}
+.addr-val{font-size:19px;font-weight:600;line-height:1.45}
+.addr .btn{align-self:flex-start;background:#fff;color:var(--ink)}
+.addr .btn:hover{background:#e9edf1}
+
+/* contact */
+.contact{background:linear-gradient(160deg,#121b24,var(--steel));color:#fff}
+.contact .sec-head p{color:#b9c5d1}
+.contact .kicker{color:#ff8a7f}
+.contact-grid{display:grid;gap:28px;align-items:start}
+@media(min-width:900px){.contact-grid{grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}}
+.mail{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:22px;text-decoration:none;transition:background .2s}
+.mail:hover{background:rgba(255,255,255,.09)}
+.mail .badge{background:var(--red);color:#fff}
+.mail-lbl{font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:700;text-transform:uppercase;line-height:1.1}
+.mail-addr{font-size:14.5px;color:#c6d1dc;margin-top:4px;word-break:normal;overflow-wrap:normal}
+.contact .btns{margin-top:4px}
+
+footer{background:#0a1016;color:#9fb0c2;font-size:14.5px;padding-top:28px;padding-bottom:28px}
+.foot{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.foot strong{color:#fff;font-weight:600}
+.foot a{color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+@media(min-width:700px){.foot{flex-direction:row;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+
+<div class="preview">Free preview website made for <strong>South Florida Automotive Repair</strong>. Like it? It can be&nbsp;yours.</div>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#top" aria-label="South Florida Automotive Repair home">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3.5 17.5a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span>
+      <span class="logo-txt">South Florida<span>Automotive Repair</span></span>
+    </a>
+    <a class="btn btn-red head-call" href="tel:+13052667901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(305) 266-7901</a>
+    <a class="head-call-mini" href="tel:+13052667901" aria-label="Call (305) 266-7901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <svg class="hero-art" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M44 6h12l2 11 8 3.5 9-6.5 8.5 8.5-6.5 9L80.5 42 92 44v12l-11.5 2-3.5 8 6.5 9-8.5 8.5-9-6.5-8 3.5L56 94H44l-2-11.5-8-3.5-9 6.5-8.5-8.5 6.5-9-3.5-8L8 56V44l11.5-2 3.5-8-6.5-9 8.5-8.5 9 6.5 8-3.5z"/><circle cx="50" cy="50" r="15"/></svg>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="kicker">Auto Repair · Miami, FL</span>
+      <h1>South Florida <em>Automotive</em> Repair</h1>
+      <p class="promise">Straightforward, friendly car repair from a neighborhood shop on SW&nbsp;45th&nbsp;St.</p>
+      <div class="btns">
+        <a class="btn btn-red" href="tel:+13052667901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (305) 266-7901</a>
+        <a class="btn btn-ghost" href="#services">See Our Services</a>
+      </div>
+      <p class="call-note">Tap to call and tell us what your car is doing.</p>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Our Services</span>
+      <h2>Car Repair Services</h2>
+      <p>From strange noises to warning lights, give us a call and we'll talk through what's going on with your vehicle.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="badge badge-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h6M12 5v3"/><path d="M6 8h9l2 2h2v7h-2l-2 2H8l-2-2H4v-3H2v-3h2V8z"/></svg></div>
+        <div><h3>Engine Repair</h3><p>Help with engines that are running rough, losing power or making noises they shouldn't.</p></div>
+      </div>
+      <div class="card">
+        <div class="badge badge-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="2.2"/><path d="M15.5 3.6a10 10 0 0 1 5.6 5.8"/></svg></div>
+        <div><h3>Brake Service</h3><p>Squeaking, grinding or a soft pedal? Bring it in and we'll take a look at your brakes.</p></div>
+      </div>
+      <div class="card">
+        <div class="badge badge-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20.5h20z"/><path d="M12 10v4.5M12 17.6v.2"/></svg></div>
+        <div><h3>Check Engine Light</h3><p>Warning light came on? We'll help track down the cause and explain it in plain language.</p></div>
+      </div>
+      <div class="card">
+        <div class="badge badge-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13" rx="2"/><path d="M7 4v3M17 4v3M6 13.5h4M14 13.5h4M16 11.5v4"/></svg></div>
+        <div><h3>Electrical &amp; Batteries</h3><p>Trouble starting, dim lights or electrical gremlins, we can help figure out what's wrong.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Why Choose Us</span>
+      <h2>Why South Florida Automotive Repair</h2>
+    </div>
+    <div class="why-grid">
+      <div class="card">
+        <div class="badge badge-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 14.5a5 5 0 0 0 8 0M9 9.5v.5M15 9.5v.5"/></svg></div>
+        <div><h3>Friendly Service</h3><p>A welcoming shop where your questions are always welcome.</p></div>
+      </div>
+      <div class="card">
+        <div class="badge badge-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></div>
+        <div><h3>Clear Answers</h3><p>Clear, plain-language explanations about your car.</p></div>
+      </div>
+      <div class="card">
+        <div class="badge badge-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div><h3>Local Shop</h3><p>Easy to find in the neighborhood, right on SW&nbsp;45th&nbsp;St.</p></div>
+      </div>
+      <div class="card">
+        <div class="badge badge-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <div><h3>Easy to Reach</h3><p>One call and you're talking to the shop about your car.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap loc">
+    <div class="sec-head">
+      <span class="kicker">Find Us</span>
+      <h2>Visit the Shop</h2>
+      <p>We're a local auto repair shop serving drivers around Miami. Stop by or call ahead to talk about your vehicle.</p>
+    </div>
+    <div class="addr">
+      <div class="addr-row">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div><div class="addr-lbl">Address</div><div class="addr-val">7301 SW 45th St<br>Miami, FL 33155</div></div>
+      </div>
+      <div class="addr-row">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <div><div class="addr-lbl">Phone</div><div class="addr-val"><a href="tel:+13052667901" style="text-decoration:none;white-space:nowrap">(305) 266-7901</a></div></div>
+      </div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=7301+SW+45th+St+Miami+FL+33155" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:24px">
+        <span class="kicker">Get in Touch</span>
+        <h2>Car Trouble? Let's Talk.</h2>
+        <p>Give us a call and tell us what's going on with your vehicle. We'll help you figure out the next step.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-red" href="tel:+13052667901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (305) 266-7901</a>
+        <a class="btn btn-ghost" href="sms:+13052667901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/></svg>Send a Text</a>
+      </div>
+    </div>
+    <a class="mail" href="mailto:southflmachine@bellsouth.net">
+      <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></svg></div>
+      <div><div class="mail-lbl">Email us</div><div class="mail-addr">southflmachine@bellsouth.net</div></div>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>South Florida Automotive Repair</strong> · 7301 SW 45th St, Miami, FL 33155</div>
+    <a href="tel:+13052667901">(305) 266-7901</a>
+  </div>
+</footer>
+
+</body>
+</html>
