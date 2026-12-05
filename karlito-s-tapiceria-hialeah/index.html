@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Karlito's Tapiceria | Upholstery &amp; Furniture Work in Hialeah, FL</title>
+<meta name="description" content="Karlito's Tapiceria: upholstery and furniture work from a local shop on W 16th Ave in Hialeah, FL. Call (786) 797-1345.">
+<script>
+/* The sticky call bar is OFF by default. It is only switched on for real visitors:
+   never with ?capture=1 / #capture, and never in automated (headless) browsers.
+   So a full-page capture can't show the bar even if the capture flag is forgotten. */
+(function(){
+  var d=document.documentElement;
+  var capture=/[?&]capture=1/.test(location.search)||location.hash==='#capture';
+  var bot=!!(navigator.webdriver);
+  if(capture||bot){d.classList.add('capture');}else{d.classList.add('has-sticky');}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#6b1e2e; --wine-dk:#4a1220; --wine-lt:#8a2c40;
+  --brass:#c9973f; --brass-lt:#e8c886;
+  --cream:#faf5ee; --sand:#f2e8da; --ink:#2a1d1f; --muted:#6c5b5d; --line:#e6d9c8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+/* No height or overflow locks anywhere: the document grows to its full content height */
+html,body{height:auto;overflow:visible}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--wine-dk)}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding-left:20px;padding-right:20px}
+svg{display:block}
+
+.preview{background:var(--ink);color:#f3e6d3;text-align:center;font-size:13px;padding:8px 14px;letter-spacing:.01em}
+.preview strong{color:var(--brass-lt);font-weight:600}
+
+header{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{width:40px;height:40px;flex-shrink:0;border-radius:50%;background:var(--wine);display:flex;align-items:center;justify-content:center}
+.logo-name{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:20px;color:var(--wine-dk);line-height:1.1}
+.logo-sub{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:700;font-size:17px;border-radius:999px;padding:15px 26px;transition:transform .15s,background .15s,box-shadow .15s}
+.btn svg{flex-shrink:0}
+.btn-call{background:var(--brass);color:var(--ink);box-shadow:0 6px 18px rgba(201,151,63,.35)}
+.btn-call:hover{background:var(--brass-lt);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-wine{background:var(--wine);color:#fff}
+.btn-wine:hover{background:var(--wine-lt)}
+.btn.head-call{display:none}
+@media(min-width:760px){.btn.head-call{display:inline-flex;padding:11px 20px;font-size:16px}}
+
+.hero{background:radial-gradient(circle at 85% 20%,var(--wine-lt) 0,transparent 55%),linear-gradient(160deg,var(--wine) 0%,var(--wine-dk) 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--brass) 0 14px,transparent 14px 24px);opacity:.75}
+.hero-in{position:relative;z-index:2;padding-top:52px;padding-bottom:64px}
+.hero-text{max-width:640px}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-lt);margin-bottom:14px}
+.hero h1{color:#fff;font-size:40px;margin-bottom:18px}
+.hero h1 span{color:var(--brass-lt)}
+.hero p.lead{font-size:18px;color:#f3e3e0;margin-bottom:28px;max-width:560px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.call-note{margin-top:18px;font-size:15px;color:#e9d2ce;display:flex;align-items:center;gap:8px}
+.call-note svg{flex-shrink:0}
+.hero-art{display:none;position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:520px;opacity:.13;z-index:1;pointer-events:none}
+@media(min-width:1200px){.hero-art{display:block}}
+@media(min-width:760px){.hero h1{font-size:56px}.hero-in{padding-top:84px;padding-bottom:96px}.hero p.lead{font-size:20px}}
+
+.strip{background:var(--sand);border-bottom:1px solid var(--line)}
+.strip-in{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;padding-top:16px;padding-bottom:16px;font-weight:600;font-size:15px;color:var(--wine-dk)}
+.strip-in span{display:flex;align-items:center;gap:8px}
+.strip-in i{width:7px;height:7px;border-radius:50%;background:var(--brass);display:inline-block;flex-shrink:0}
+
+section.block{padding-top:64px;padding-bottom:64px}
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head h2{font-size:32px;margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+@media(min-width:760px){section.block{padding-top:88px;padding-bottom:88px}.sec-head h2{font-size:40px}}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--wine-lt);margin-bottom:10px;display:block}
+
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:700px){.grid.two{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;gap:18px;align-items:flex-start}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:16px}
+.badge{width:60px;height:60px;min-width:60px;flex-shrink:0;align-self:flex-start;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--sand);color:var(--wine)}
+.badge.dark{background:var(--wine);color:var(--brass-lt)}
+
+.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:700px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.why-grid{grid-template-columns:repeat(4,1fr)}.why-grid .card{flex-direction:column}}
+.why .card{background:var(--cream)}
+
+.loc{display:grid;gap:28px;grid-template-columns:1fr;align-items:center}
+@media(min-width:900px){.loc{grid-template-columns:1.1fr 1fr;gap:48px}}
+.loc h2{font-size:32px;margin-bottom:14px}
+@media(min-width:760px){.loc h2{font-size:36px}}
+.loc-panel{background:var(--wine);color:#fff;border-radius:22px;padding:30px;position:relative;overflow:hidden}
+.loc-panel h3{color:#fff;font-size:24px;margin-bottom:14px}
+.loc-row{display:flex;gap:14px;align-items:flex-start}
+.loc-row .badge{background:rgba(255,255,255,.12);color:var(--brass-lt);width:52px;height:52px;min-width:52px}
+.loc-row address{font-style:normal;font-size:18px;line-height:1.5}
+.loc-panel .btn{margin-top:22px}
+
+.contact{background:var(--sand)}
+.c-grid{display:grid;gap:18px;grid-template-columns:1fr;margin-bottom:30px}
+@media(min-width:760px){.c-grid{grid-template-columns:1fr 1fr}.c-grid .c-email{grid-column:1/-1}}
+@media(min-width:1100px){.c-grid{grid-template-columns:repeat(3,1fr)}.c-grid .c-email{grid-column:auto}}
+.c-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;gap:16px;align-items:flex-start;text-decoration:none;min-width:0}
+.c-card .badge{width:52px;height:52px;min-width:52px}
+.c-label{font-weight:700;font-size:18px;color:var(--wine-dk);display:block}
+.c-val{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.c-email .c-val,.c-phone .c-val{white-space:nowrap}
+a.c-card:hover{border-color:var(--brass)}
+.c-btns{display:flex;flex-wrap:wrap;gap:12px}
+.c-btns .btn{flex:1 1 220px}
+.btn-outline{background:#fff;color:var(--wine-dk);border:2px solid var(--wine)}
+.btn-outline:hover{background:var(--cream)}
+
+footer{background:var(--ink);color:#d8c9c4;padding-top:40px;padding-bottom:40px}
+.foot-in{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+@media(min-width:760px){.foot-in{flex-direction:row;justify-content:space-between;align-items:center}}
+.foot-name{font-family:Fraunces,Georgia,serif;font-size:22px;color:#fff;font-weight:700}
+footer a{color:var(--brass-lt);text-decoration:none;font-weight:600;white-space:nowrap}
+.foot-small{font-size:14px;color:#a8968f}
+
+/* Sticky call bar: hidden by default, only shown for real visitors on phones */
+.sticky{display:none;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px;background:rgba(42,29,31,.96);gap:10px}
+.sticky .btn{flex:1;padding:13px 16px;font-size:16px}
+@media(max-width:759px){
+  html.has-sticky .sticky{display:flex}
+  html.has-sticky body{padding-bottom:76px}
+  html.has-sticky{scroll-behavior:smooth}
+}
+
+/* Capture mode: never a sticky bar, no bottom spacer, no smooth scroll, no locks */
+html.capture,html.capture body{height:auto !important;overflow:visible !important;scroll-behavior:auto}
+html.capture body{padding-bottom:0 !important}
+html.capture .sticky{display:none !important}
+
+@media(max-width:420px){
+  .preview{font-size:12px}
+  .hero h1{font-size:36px}
+  .logo-name{font-size:18px}
+}
+</style>
+</head>
+<body>
+
+<div class="preview">Free preview website made for <strong>Karlito's Tapiceria</strong>. Like it? It can be&nbsp;yours.</div>
+
+<header>
+  <div class="wrap head-in">
+    <a href="#top" class="logo" aria-label="Karlito's Tapiceria home">
+      <span class="logo-mark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8c886" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4"/><path d="M4 11a2 2 0 0 1 2 2v2h12v-2a2 2 0 1 1 4 0v4H2v-4a2 2 0 0 1 2-2z"/><path d="M5 17v3M19 17v3"/></svg>
+      </span>
+      <span><span class="logo-name">Karlito's Tapiceria</span><span class="logo-sub">Upholstery &amp; Furniture</span></span>
+    </a>
+    <a class="btn btn-wine head-call" href="tel:+17867971345">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.700c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      (786) 797-1345
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <svg class="hero-art" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M45 95V60a25 25 0 0 1 25-25h60a25 25 0 0 1 25 25v35"/>
+    <path d="M30 95a15 15 0 0 1 15 15v15h110v-15a15 15 0 1 1 30 0v35H15v-35a15 15 0 0 1 15-15z"/>
+    <path d="M35 150v20M165 150v20"/>
+    <path d="M70 60h60M70 80h60" stroke-dasharray="6 8"/>
+  </svg>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <span class="kicker">Local shop in Hialeah, FL</span>
+      <h1>Furniture work done <span>with care</span></h1>
+      <p class="lead">Upholstery and furniture help from Karlito's Tapiceria. Tell us about your piece and we'll talk through what it needs.</p>
+      <div class="btn-row">
+        <a class="btn btn-call" href="tel:+17867971345">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (786) 797-1345
+        </a>
+        <a class="btn btn-ghost" href="#services">Our Services</a>
+      </div>
+      <p class="call-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        3655 W 16th Ave, Bay #27
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <span><i></i>Upholstery</span>
+    <span><i></i>Furniture assembly</span>
+    <span><i></i>Friendly, local service</span>
+  </div>
+</div>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2>How we can help</h2>
+      <p>From the fabric on your favorite chair to getting a new piece put together, give us a call and tell us what you have in mind.</p>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <span class="badge">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4"/><path d="M4 11a2 2 0 0 1 2 2v2h12v-2a2 2 0 1 1 4 0v4H2v-4a2 2 0 0 1 2-2z"/><path d="M5 17v3M19 17v3"/></svg>
+        </span>
+        <div><h3>Furniture Upholstery</h3><p>Upholstery work for chairs, sofas and other furniture pieces.</p></div>
+      </div>
+      <div class="card">
+        <span class="badge">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v12a3 3 0 0 0 3 3h5"/><path d="M15 6h6M18 6v13"/><path d="M16 10h4M16 14h4"/></svg>
+        </span>
+        <div><h3>Furniture Assembly</h3><p>Help putting furniture together so it's ready to use.</p></div>
+      </div>
+      <div class="card">
+        <span class="badge">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4 7 17l-3 3"/><path d="M17 4h3v3"/><path d="M18.5 5.5 20 4"/><path d="M7 17c-3-1-4-4-2-6s5-1 6 1-1 6-4 9"/></svg>
+        </span>
+        <div><h3>Refreshing Worn Pieces</h3><p>Give a tired, well-loved piece of furniture a new look.</p></div>
+      </div>
+      <div class="card">
+        <span class="badge">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 2h6v4H9z"/><path d="M9 12h6M9 16h4"/></svg>
+        </span>
+        <div><h3>Help Planning Your Project</h3><p>Not sure where to start? Call and we'll talk through your furniture project.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>Why Karlito's Tapiceria</h2>
+      <p>A neighborhood shop that treats your furniture like it matters, because it does.</p>
+    </div>
+    <div class="why-grid">
+      <div class="card">
+        <span class="badge dark">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 14.5s1.5 2 4 2 4-2 4-2"/><path d="M9 9.5h.01M15 9.5h.01" stroke-width="3"/></svg>
+        </span>
+        <div><h3>Friendly Service</h3><p>Easy to talk to, from the first call to the finished piece.</p></div>
+      </div>
+      <div class="card">
+        <span class="badge dark">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        </span>
+        <div><h3>Care for Your Pieces</h3><p>Your furniture is handled with attention and respect.</p></div>
+      </div>
+      <div class="card">
+        <span class="badge dark">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14.5h4"/></svg>
+        </span>
+        <div><h3>Clear Communication</h3><p>Plain-language explanations so you know what to expect.</p></div>
+      </div>
+      <div class="card">
+        <span class="badge dark">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </span>
+        <div><h3>A Local Shop</h3><p>A neighborhood workshop on W 16th Ave you can easily reach.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="area">
+  <div class="wrap loc">
+    <div>
+      <span class="eyebrow">Where we work</span>
+      <h2>Serving Hialeah and nearby</h2>
+      <p style="color:var(--muted);max-width:520px">Our shop is located on W 16th Ave. Give us a call before you stop by, and we'll be happy to talk about your furniture.</p>
+    </div>
+    <div class="loc-panel">
+      <h3>Visit the shop</h3>
+      <div class="loc-row">
+        <span class="badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </span>
+        <address>3655 W 16th Ave, Bay #27<br>Hialeah, FL 33012</address>
+      </div>
+      <a class="btn btn-call" href="https://www.google.com/maps/search/?api=1&amp;query=3655+W+16th+Ave+Bay+27+Hialeah+FL+33012" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's talk about your furniture</h2>
+      <p>Call Karlito's Tapiceria and tell us about your piece.</p>
+    </div>
+    <div class="c-grid">
+      <a class="c-card c-phone" href="tel:+17867971345">
+        <span class="badge dark">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        </span>
+        <span><span class="c-label">Call us</span><span class="c-val">(786) 797-1345</span></span>
+      </a>
+      <div class="c-card">
+        <span class="badge dark">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </span>
+        <span><span class="c-label">Address</span><span class="c-val">3655 W 16th Ave, Bay #27<br>Hialeah, FL 33012</span></span>
+      </div>
+      <a class="c-card c-email" href="mailto:karlitotapiceria@gmail.com">
+        <span class="badge dark">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></svg>
+        </span>
+        <span><span class="c-label">Email us</span><span class="c-val">karlitotapiceria@gmail.com</span></span>
+      </a>
+    </div>
+    <div class="c-btns">
+      <a class="btn btn-wine" href="tel:+17867971345">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Call (786) 797-1345
+      </a>
+      <a class="btn btn-outline" href="sms:+17867971345">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/></svg>
+        Send a Text
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <div class="foot-name">Karlito's Tapiceria</div>
+      <div class="foot-small">3655 W 16th Ave, Bay #27, Hialeah, FL 33012</div>
+    </div>
+    <a href="tel:+17867971345">(786) 797-1345</a>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-call" href="tel:+17867971345">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call Now
+  </a>
+  <a class="btn btn-ghost" href="sms:+17867971345">Send a Text</a>
+</div>
+
+</body>
+</html>
