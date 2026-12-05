@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Isaacs Industries Inc. | Home Cleaning in Miami, FL | (305) 793-8485</title>
+<meta name="description" content="Isaacs Industries Inc. offers home cleaning in Miami, FL. Call (305) 793-8485 to talk about cleaning your home.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f2a33;
+  --muted:#4a6670;
+  --teal:#0e8f8a;
+  --teal-dark:#0a6d69;
+  --mint:#e6f6f3;
+  --mint-2:#cfeee8;
+  --sky:#f3fafb;
+  --line:#d8e9ea;
+  --white:#fff;
+  --accent:#ffd166;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding-left:20px;padding-right:20px}
+@media(min-width:760px){.wrap{padding-left:24px;padding-right:24px}}
+
+/* Preview banner */
+.preview{background:var(--ink);color:#e7f3f4;font-size:13px;text-align:center;padding:8px 14px;line-height:1.45}
+.preview strong{color:var(--accent);font-weight:700}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;border-radius:999px;padding:15px 24px;white-space:nowrap;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;border:2px solid transparent;flex-shrink:0}
+.btn svg{width:20px;height:20px;flex-shrink:0}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 8px 20px rgba(14,143,138,.28)}
+.btn-primary:hover{background:var(--teal-dark);transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--teal-dark);border-color:var(--mint-2)}
+.btn-ghost:hover{border-color:var(--teal)}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Header */
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-mark{width:42px;height:42px;flex-shrink:0;border-radius:12px;background:linear-gradient(135deg,var(--teal),#33b8a6);display:grid;place-items:center}
+.logo-mark svg{width:24px;height:24px}
+.logo-text{min-width:0}
+.logo-name{display:block;font-weight:800;font-size:17px;line-height:1.15;letter-spacing:-.01em}
+.logo-sub{display:block;font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+.btn.head-call{display:none}
+.head-icon{width:46px;height:46px;flex-shrink:0;border-radius:50%;background:var(--teal);display:grid;place-items:center}
+.head-icon svg{width:22px;height:22px}
+@media(min-width:760px){
+  .btn.head-call{display:inline-flex;padding:11px 20px;font-size:15px}
+  .head-icon{display:none}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--mint) 0%,var(--sky) 100%)}
+.hero-art{display:none}
+@media(min-width:1200px){
+  .hero-art{display:block;position:absolute;right:-60px;top:-40px;width:420px;height:420px;opacity:.5;pointer-events:none}
+}
+.hero-in{position:relative;z-index:1;display:grid;gap:28px;padding-top:40px;padding-bottom:48px}
+.hero-in > div{min-width:0}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);background:#fff;border:1px solid var(--mint-2);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(32px,8vw,54px);line-height:1.08;letter-spacing:-.025em;font-weight:800;margin-bottom:14px}
+.hero h1 span{color:var(--teal)}
+.promise{font-size:clamp(19px,4.6vw,23px);font-weight:600;line-height:1.4;margin-bottom:12px}
+.lead{color:var(--muted);margin-bottom:26px;max-width:540px}
+.hero .btn-row .btn{flex:1 1 auto}
+@media(min-width:480px){.hero .btn-row .btn{flex:0 0 auto}}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 18px 40px rgba(15,42,51,.07)}
+.info-card h2{font-size:16px;font-weight:800;margin-bottom:14px}
+.info-item{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.info-item:first-of-type{border-top:0;padding-top:0}
+.info-item > div{min-width:0}
+.info-label{display:block;font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.info-val{font-weight:700;text-decoration:none}
+.info-val.phone{white-space:nowrap;font-size:18px}
+@media(min-width:960px){
+  .hero-in{grid-template-columns:1.25fr .85fr;align-items:center;gap:48px;padding-top:72px;padding-bottom:84px}
+}
+
+/* Badges */
+.badge{width:48px;height:48px;min-width:48px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:var(--mint);color:var(--teal-dark);display:grid;place-items:center}
+.badge svg{width:24px;height:24px}
+.badge.sm{width:40px;height:40px;min-width:40px}
+.badge.sm svg{width:20px;height:20px}
+
+/* Strip */
+.strip{background:var(--teal);color:#fff}
+.strip-in{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;padding-top:16px;padding-bottom:16px;font-weight:600;font-size:15px}
+.strip-in span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.strip-in svg{width:18px;height:18px;flex-shrink:0}
+
+/* Sections */
+section.block{padding-top:64px;padding-bottom:64px}
+.sec-kicker{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.sec-title{font-size:clamp(27px,6vw,38px);line-height:1.15;letter-spacing:-.02em;font-weight:800;margin-bottom:12px}
+.sec-text{color:var(--muted);max-width:620px;margin-bottom:34px}
+
+/* Services */
+.svc-grid{display:grid;gap:18px}
+@media(min-width:700px){.svc-grid{grid-template-columns:1fr 1fr}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;gap:18px;align-items:flex-start;transition:border-color .15s ease,box-shadow .15s ease}
+.svc:hover{border-color:var(--mint-2);box-shadow:0 12px 30px rgba(15,42,51,.06)}
+.svc > div{min-width:0}
+.svc .badge{width:56px;height:56px;min-width:56px;border-radius:16px;background:linear-gradient(135deg,var(--mint),var(--mint-2))}
+.svc .badge svg{width:30px;height:30px}
+.svc h3{font-size:19px;font-weight:800;margin-bottom:4px;letter-spacing:-.01em}
+.svc p{color:var(--muted);font-size:16px}
+
+/* Why */
+.why{background:var(--sky);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;gap:18px}
+@media(min-width:860px){.why-grid{grid-template-columns:repeat(3,1fr)}}
+.why-card{background:#fff;border-radius:var(--radius);padding:24px;border:1px solid var(--line);display:flex;gap:16px;align-items:flex-start}
+.why-card > div{min-width:0}
+@media(min-width:860px){.why-card{flex-direction:column}}
+.why-card h3{font-size:18px;font-weight:800;margin-bottom:4px}
+.why-card p{color:var(--muted);font-size:16px}
+
+/* Area */
+.area-panel{background:linear-gradient(135deg,var(--teal) 0%,#139c8f 100%);color:#fff;border-radius:24px;padding:30px 24px;display:grid;gap:22px;position:relative;overflow:hidden}
+.area-panel > div{min-width:0;position:relative;z-index:1}
+.area-panel .sec-kicker{color:#bff0e6}
+.area-panel .sec-title{color:#fff}
+.area-panel p{color:#e2f6f2}
+.addr-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:22px;display:flex;gap:16px;align-items:flex-start}
+.addr-box .badge{background:#fff;color:var(--teal-dark)}
+.addr-box strong{display:block;font-size:17px;margin-bottom:2px}
+.addr-box a{font-weight:700;color:#fff}
+@media(min-width:900px){.area-panel{grid-template-columns:1.2fr 1fr;align-items:center;padding:48px}}
+
+/* Contact */
+.contact{text-align:left}
+.contact-grid{display:grid;gap:16px;margin-bottom:28px}
+.c-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;gap:14px;align-items:flex-start;min-width:0}
+.c-card > div{min-width:0}
+.c-label{display:block;font-weight:800;font-size:17px}
+.c-val{color:var(--muted);text-decoration:none;font-weight:600}
+.c-val.nowrap{white-space:nowrap}
+.c-email{font-size:14px;white-space:nowrap}
+@media(min-width:400px){.c-email{font-size:15px}}
+@media(min-width:760px){
+  .contact-grid{grid-template-columns:1fr 1fr}
+  .c-card.email{grid-column:1/-1}
+}
+@media(min-width:1100px){
+  .contact-grid{grid-template-columns:repeat(3,1fr)}
+  .c-card.email{grid-column:auto}
+}
+.cta-box{background:var(--ink);color:#fff;border-radius:24px;padding:30px 24px;display:grid;gap:20px}
+.cta-box h3{font-size:clamp(22px,5vw,28px);line-height:1.2;font-weight:800}
+.cta-box p{color:#b9d3d6}
+.cta-box .btn-row .btn{flex:1 1 auto}
+.cta-box .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+@media(min-width:480px){.cta-box .btn-row .btn{flex:0 0 auto}}
+@media(min-width:900px){.cta-box{grid-template-columns:1fr auto;align-items:center;padding:40px 44px}}
+
+/* Footer */
+footer{background:#0a1f26;color:#a9c3c7;padding-top:36px;padding-bottom:36px;font-size:15px}
+.foot-in{display:grid;gap:14px}
+.foot-name{color:#fff;font-weight:800;font-size:18px}
+footer a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.foot-small{font-size:13px;color:#7f9da2}
+@media(min-width:760px){.foot-in{grid-template-columns:1fr auto;align-items:center}}
+
+/* Sticky call bar (phone only) */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;box-shadow:0 -8px 24px rgba(15,42,51,.08)}
+.callbar .btn{flex:1;padding:13px 14px;font-size:15px}
+body{padding-bottom:76px}
+@media(min-width:760px){.callbar{display:none}body{padding-bottom:0}}
+
+/* Capture mode */
+.capture .callbar{display:none !important}
+.capture body, body.capture{padding-bottom:0 !important}
+html.capture, html.capture body{height:auto !important;overflow:visible !important}
+.capture header{position:static}
+</style>
+<script>
+if(/[?&]capture=1/.test(location.search)){document.documentElement.classList.add('capture');}
+</script>
+</head>
+<body>
+
+<div class="preview">Free preview website made for <strong>Isaacs Industries Inc.</strong> Like it? It can be&nbsp;yours.</div>
+
+<header>
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="Isaacs Industries Inc. home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+      </span>
+      <span class="logo-text">
+        <span class="logo-name">Isaacs Industries Inc.</span>
+        <span class="logo-sub">Home Cleaning · Miami, FL</span>
+      </span>
+    </a>
+    <a class="btn btn-primary head-call" href="tel:+13057938485">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      (305) 793-8485
+    </a>
+    <a class="head-icon" href="tel:+13057938485" aria-label="Call (305) 793-8485">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <svg class="hero-art" viewBox="0 0 400 400" aria-hidden="true">
+      <circle cx="220" cy="180" r="150" fill="#cfeee8"/>
+      <circle cx="120" cy="300" r="60" fill="#fff" opacity=".8"/>
+      <circle cx="320" cy="80" r="34" fill="#fff" opacity=".9"/>
+      <path d="M230 90l14 36 36 14-36 14-14 36-14-36-36-14 36-14z" fill="#0e8f8a" opacity=".35"/>
+    </svg>
+    <div class="wrap hero-in">
+      <div>
+        <span class="kicker">Home Cleaning in Miami</span>
+        <h1>Isaacs Industries <span>Inc.</span></h1>
+        <p class="promise">A fresh, spotless home, so you can get back to what matters.</p>
+        <p class="lead">Friendly home cleaning from a local team based on Brickell&nbsp;Ave. Give us a call and let's talk about what your home needs.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+13057938485">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (305) 793-8485
+          </a>
+          <a class="btn btn-ghost" href="sms:+13057938485">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Send a Text
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="info-card">
+          <h2>Get in touch</h2>
+          <div class="info-item">
+            <span class="badge sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><span class="info-label">Call</span><a class="info-val phone" href="tel:+13057938485">(305) 793-8485</a></div>
+          </div>
+          <div class="info-item">
+            <span class="badge sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><span class="info-label">Office</span><span class="info-val">1110 Brickell Ave, Ste 400<br>Miami, FL 33131</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-in">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Home cleaning</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Friendly, local team</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Based in Brickell</span>
+    </div>
+  </div>
+
+  <section class="block" id="services">
+    <div class="wrap">
+      <p class="sec-kicker">Services</p>
+      <h2 class="sec-title">Cleaning services for your home</h2>
+      <p class="sec-text">From everyday upkeep to a more thorough clean, we'll help you keep your place looking and feeling its best.</p>
+      <div class="svc-grid">
+        <div class="svc">
+          <span class="badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15L14 6l10 9"/><path d="M7 13v13h14V13"/><path d="M12 26v-6h4v6"/><path d="M26 3l1 2.5L29.5 6.5 27 7.5 26 10l-1-2.5L22.5 6.5 25 5.5z"/></svg>
+          </span>
+          <div><h3>Regular Home Cleaning</h3><p>Ongoing cleaning to keep your home tidy, fresh and comfortable week to week.</p></div>
+        </div>
+        <div class="svc">
+          <span class="badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 12h8l2 5v11H9V17z"/><path d="M12 12V7h7"/><path d="M19 5v4h4l3-2"/><path d="M27 12h.01M29 15h.01M27 18h.01"/></svg>
+          </span>
+          <div><h3>Deep Cleaning</h3><p>A more thorough clean for when your home needs extra attention.</p></div>
+        </div>
+        <div class="svc">
+          <span class="badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V8a4 4 0 0 1 8 0"/><path d="M5 13h22"/><path d="M7 13v4a9 9 0 0 0 18 0v-4"/><path d="M12 28h8"/><path d="M16 26v2"/><path d="M16 11.5v.01"/></svg>
+          </span>
+          <div><h3>Kitchens &amp; Bathrooms</h3><p>Help bringing a fresh, clean shine to the rooms that see the most use.</p></div>
+        </div>
+        <div class="svc">
+          <span class="badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15V10a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5"/><path d="M4 17a2.5 2.5 0 0 1 5 0v2h14v-2a2.5 2.5 0 0 1 5 0v7H4z"/><path d="M7 24v3M25 24v3"/></svg>
+          </span>
+          <div><h3>Living Areas &amp; Bedrooms</h3><p>Cleaning for the everyday spaces where you relax, rest and spend time together.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block why" id="why">
+    <div class="wrap">
+      <p class="sec-kicker">Why Choose Us</p>
+      <h2 class="sec-title">A cleaner home, made simple</h2>
+      <p class="sec-text">We keep things easy, so getting help with your home feels like a weight off your shoulders.</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 14.5s1.5 2 4 2 4-2 4-2"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span>
+          <div><h3>Friendly Service</h3><p>Warm, respectful people who treat your home with care.</p></div>
+        </div>
+        <div class="why-card">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.2 5.8L20 10l-5.8 2.2L12 18l-2.2-5.8L4 10l5.8-2.2z"/><path d="M19 17v4M17 19h4"/></svg></span>
+          <div><h3>Attention to Detail</h3><p>A focus on the little things that make a home feel truly clean.</p></div>
+        </div>
+        <div class="why-card">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h8"/></svg></span>
+          <div><h3>Clear Communication</h3><p>Plain-language answers to your questions, from the first call on.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="area">
+    <div class="wrap">
+      <div class="area-panel">
+        <div>
+          <p class="sec-kicker">Where We Work</p>
+          <h2 class="sec-title">Home cleaning across Miami</h2>
+          <p>Our office is in the Brickell area. Call us to check whether your home is in our service area.</p>
+        </div>
+        <div>
+          <div class="addr-box">
+            <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <strong>Our office</strong>
+              1110 Brickell Ave, Ste 400<br>Miami, FL 33131
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact" style="padding-top:8px">
+    <div class="wrap">
+      <p class="sec-kicker">Contact</p>
+      <h2 class="sec-title">Ready for a cleaner home?</h2>
+      <p class="sec-text">Call, send a text or email us. We'd be glad to hear from you.</p>
+      <div class="contact-grid">
+        <div class="c-card">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div><span class="c-label">Call us</span><a class="c-val nowrap" href="tel:+13057938485">(305) 793-8485</a></div>
+        </div>
+        <div class="c-card">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><span class="c-label">Office</span><span class="c-val">1110 Brickell Ave, Ste 400, Miami, FL 33131</span></div>
+        </div>
+        <div class="c-card email">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <div><span class="c-label">Email us</span><a class="c-val c-email" href="mailto:contact@isaacs-industries.info">contact@isaacs-industries.info</a></div>
+        </div>
+      </div>
+      <div class="cta-box">
+        <div>
+          <h3>Let's talk about your home</h3>
+          <p>One quick call is all it takes to get started.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+13057938485">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (305) 793-8485
+          </a>
+          <a class="btn btn-ghost" href="sms:+13057938485">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Send a Text
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <div class="foot-name">Isaacs Industries Inc.</div>
+      <div>Home cleaning · 1110 Brickell Ave, Ste 400, Miami, FL 33131</div>
+    </div>
+    <div><a href="tel:+13057938485">(305) 793-8485</a></div>
+    <div class="foot-small">© 2026 Isaacs Industries Inc. Free preview website.</div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+13057938485">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call Now
+  </a>
+  <a class="btn btn-ghost" href="sms:+13057938485">Send a Text</a>
+</div>
+
+</body>
+</html>
