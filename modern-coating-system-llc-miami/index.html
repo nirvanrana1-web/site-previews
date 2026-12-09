@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Modern Coating System LLC | Roofing in Miami, FL</title>
+<meta name="description" content="Modern Coating System LLC is a roofing company on NW 66th St in Miami, FL. Call (786) 589-8639 to talk about your roof.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#16222e;
+  --navy-2:#1f2f3e;
+  --slate:#4a5966;
+  --ink:#1b2530;
+  --muted:#5b6873;
+  --line:#e3e0da;
+  --bg:#f7f5f1;
+  --card:#ffffff;
+  --accent:#c2572b;
+  --accent-dark:#a3461f;
+  --accent-soft:#f6e6dc;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;padding-bottom:76px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.15;color:var(--ink)}
+a{color:inherit}
+svg{display:block}
+.wrap{max-width:1160px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}
+
+/* preview banner */
+.preview{background:#0f1820;color:#d9dfe4;font-size:12.5px;text-align:center;padding:8px 12px;line-height:1.45}
+.preview strong{color:#fff;font-weight:600}
+
+/* header */
+header{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-mark{width:42px;height:42px;flex-shrink:0;border-radius:10px;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.logo-text{min-width:0}
+.logo-name,.logo-sub{display:block}
+.logo-name{font-family:Archivo,sans-serif;font-weight:800;font-size:16px;letter-spacing:.2px;color:var(--ink);line-height:1.2}
+.logo-sub{font-size:12.5px;color:var(--muted);line-height:1.3}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:16px;text-decoration:none;border-radius:12px;padding:15px 22px;transition:background .15s,transform .15s;border:2px solid transparent;line-height:1.2}
+.btn svg{width:20px;height:20px;flex-shrink:0}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:#cfd5da}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn.head-call{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+.hero-art{display:none}
+.hero-in{position:relative;z-index:1;display:grid;gap:32px;padding-top:44px;padding-bottom:52px}
+.hero-in > div{min-width:0}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--accent)}
+.hero h1{font-size:36px;font-weight:800;margin-top:14px;letter-spacing:-.5px}
+.hero .promise{font-size:19px;color:var(--slate);margin-top:14px;max-width:560px}
+.hero-actions{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.hero-actions .btn{width:100%}
+.hero-card{position:relative;overflow:hidden;background:var(--navy);color:#fff;border-radius:18px;padding:26px 22px}
+.hero-card::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.05);top:-50px;right:-50px}
+.hero-card h2{color:#fff;font-size:20px;position:relative;z-index:1}
+.hc-row{display:flex;gap:14px;margin-top:18px;position:relative;z-index:1}
+.hc-row .badge{background:rgba(255,255,255,.1)}
+.hc-row .badge svg{stroke:#fff}
+.hc-label{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.1em;color:#a9b6c2}
+.hc-val{display:block;font-weight:600;font-size:16px;color:#fff;text-decoration:none}
+
+/* badge */
+.badge{width:46px;height:46px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:var(--accent-soft);display:flex;align-items:center;justify-content:center}
+.badge svg{width:22px;height:22px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* strip */
+.strip{background:var(--navy);color:#fff}
+.strip-in{display:grid;gap:14px;padding-top:20px;padding-bottom:20px}
+.strip-item{display:flex;align-items:center;gap:12px;font-weight:500;font-size:15px}
+.strip-item svg{width:20px;height:20px;flex-shrink:0;fill:none;stroke:#e9a07f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.strip-item a{text-decoration:none}
+
+/* sections */
+section.block{padding-top:64px;padding-bottom:64px}
+.sec-head{max-width:640px;margin-bottom:32px}
+.sec-head h2{font-size:30px;font-weight:800;margin-top:10px;letter-spacing:-.3px}
+.sec-head p{color:var(--muted);margin-top:12px;font-size:17px}
+
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 22px;display:flex;gap:16px}
+.card h3{font-size:19px;font-weight:700}
+.card p{color:var(--muted);margin-top:6px;font-size:15.5px}
+
+.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why .card{background:var(--bg);border-color:transparent}
+
+/* area */
+.area-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 22px;display:flex;gap:16px;max-width:640px}
+.area-box h3{font-size:19px}
+.area-box p{color:var(--muted);margin-top:6px;font-size:15.5px}
+
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#b9c4ce}
+.contact .kicker{color:#e9a07f}
+.contact .kicker::before{background:#e9a07f}
+.c-actions{display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
+.c-actions .btn{width:100%}
+.c-grid{display:grid;gap:14px}
+.c-card{background:var(--navy-2);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px 18px;display:flex;gap:14px;min-width:0}
+.c-card > div{min-width:0}
+.c-card .badge{width:44px;height:44px;background:rgba(255,255,255,.08)}
+.c-card .badge svg{stroke:#e9a07f}
+.c-label{display:block;font-weight:600;font-size:16px;color:#fff}
+.c-val{display:block;color:#c7d1da;font-size:15px;text-decoration:none;margin-top:2px}
+.c-val.email{font-size:14px;overflow-wrap:normal;word-break:normal}
+a.c-val:hover{color:#fff;text-decoration:underline}
+
+/* footer */
+footer{background:#0f1820;color:#9fadb9;font-size:14.5px}
+.foot-in{display:flex;flex-direction:column;gap:16px;padding-top:32px;padding-bottom:32px}
+footer .logo-name{color:#fff}
+footer .logo-sub{color:#9fadb9}
+footer a{color:#fff;text-decoration:none;font-weight:600}
+
+/* sticky call bar (phone) */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 16px}
+.callbar .btn{width:100%}
+
+/* capture mode */
+html.capture .callbar{display:none}
+html.capture body{padding-bottom:0}
+
+@media (min-width:380px){
+  .hero h1{font-size:40px}
+}
+@media (min-width:640px){
+  .hero-actions,.c-actions{flex-direction:row;flex-wrap:wrap}
+  .hero-actions .btn,.c-actions .btn{width:auto}
+  .strip-in{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:760px){
+  .btn.head-call{display:inline-flex;padding:11px 18px;font-size:15px}
+  .callbar{display:none}
+  body{padding-bottom:0}
+  .logo-name{font-size:18px}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  .grid.three .card{flex-direction:column}
+  .c-grid{grid-template-columns:repeat(2,1fr)}
+  .c-card.email-card{grid-column:1/-1}
+  section.block{padding-top:84px;padding-bottom:84px}
+  .sec-head h2{font-size:36px}
+}
+@media (min-width:960px){
+  .hero-in{grid-template-columns:1.25fr .9fr;align-items:center;gap:48px;padding-top:72px;padding-bottom:84px}
+  .hero h1{font-size:52px}
+  .hero .promise{font-size:20px}
+}
+@media (min-width:1100px){
+  .c-grid{grid-template-columns:repeat(3,1fr)}
+  .c-card.email-card{grid-column:auto}
+}
+@media (min-width:1200px){
+  .hero-art{display:block;position:absolute;right:-60px;bottom:-30px;width:420px;opacity:.07;z-index:0;pointer-events:none}
+  .hero-art svg{width:100%;height:auto}
+}
+</style>
+</head>
+<body>
+<script>if(location.search.indexOf('capture=1')>-1){document.documentElement.className+=' capture';}</script>
+
+<div class="preview">Free preview website made for <strong>Modern Coating System LLC</strong>. Like it? It&nbsp;can&nbsp;be&nbsp;yours.</div>
+
+<header>
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="Modern Coating System LLC home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e9a07f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 4l10 8"/><path d="M5 10v9h14v-9"/></svg>
+      </span>
+      <span class="logo-text">
+        <span class="logo-name">Modern Coating System</span>
+        <span class="logo-sub">Roofing · Miami, FL</span>
+      </span>
+    </a>
+    <a class="btn btn-primary head-call" href="tel:+17865898639">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      (786) 589-8639
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 400 260" fill="none" stroke="#16222e" stroke-width="10" stroke-linejoin="round"><path d="M10 150 200 20l190 130"/><path d="M60 120v130h280V120"/><path d="M60 170h280M60 210h280"/></svg>
+  </div>
+  <div class="wrap hero-in">
+    <div>
+      <span class="kicker">Roofing · Miami, FL</span>
+      <h1>Modern Coating System LLC</h1>
+      <p class="promise">Roofing help that keeps the rain where it belongs: outside.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+17865898639">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (786) 589-8639
+        </a>
+        <a class="btn btn-ghost" href="#services">See our services</a>
+      </div>
+    </div>
+    <div>
+      <div class="hero-card">
+        <h2>Talk to us about your roof</h2>
+        <div class="hc-row">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div>
+            <span class="hc-label">Address</span>
+            <span class="hc-val">2980&nbsp;NW&nbsp;66th&nbsp;St, Miami,&nbsp;FL&nbsp;33147</span>
+          </div>
+        </div>
+        <div class="hc-row">
+          <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <div>
+            <span class="hc-label">Phone</span>
+            <a class="hc-val" href="tel:+17865898639">(786) 589-8639</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <div class="strip-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+      Roofing services
+    </div>
+    <div class="strip-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      On NW&nbsp;66th&nbsp;St, ZIP&nbsp;33147
+    </div>
+    <div class="strip-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <a href="tel:+17865898639">(786) 589-8639</a>
+    </div>
+  </div>
+</div>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Services</span>
+      <h2>Roofing services</h2>
+      <p>From small trouble spots to a whole new roof, give us a call and we'll talk it through. Questions about roof coatings are welcome too.</p>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/></svg></span>
+        <div>
+          <h3>Roof Repairs</h3>
+          <p>Help with worn, damaged or trouble spots on your roof.</p>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
+        <div>
+          <h3>Roof Replacement</h3>
+          <p>When it's time for a new roof, we'll help you plan the project.</p>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></span>
+        <div>
+          <h3>Roof Leaks</h3>
+          <p>Seeing drips or stains? We'll help track down the cause.</p>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
+        <div>
+          <h3>Roof Upkeep</h3>
+          <p>Keep your roof in good shape with regular care.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Why Choose Us</span>
+      <h2>Why Modern Coating System</h2>
+    </div>
+    <div class="grid three">
+      <div class="card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <div>
+          <h3>Plain-Language Answers</h3>
+          <p>Clear, plain-language explanations about your roof.</p>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></span>
+        <div>
+          <h3>Friendly Service</h3>
+          <p>Easy to talk to, from the first call onward.</p>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+        <div>
+          <h3>Care for Your Home</h3>
+          <p>Your roof protects everything under it. We treat it that way.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="area">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Where We Work</span>
+      <h2>Your local roofer</h2>
+      <p>We're based in Miami. Give us a call to check whether we can help at your address.</p>
+    </div>
+    <div class="area-box">
+      <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+      <div>
+        <h3>Our address</h3>
+        <p>2980&nbsp;NW&nbsp;66th&nbsp;St<br>Miami,&nbsp;FL&nbsp;33147</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Get in Touch</span>
+      <h2>Let's talk about your roof</h2>
+      <p>Call, text or email and tell us what's going on up there.</p>
+    </div>
+    <div class="c-actions">
+      <a class="btn btn-light" href="tel:+17865898639">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call (786) 589-8639
+      </a>
+      <a class="btn btn-outline-light" href="sms:+17865898639">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Send a text
+      </a>
+    </div>
+    <div class="c-grid">
+      <div class="c-card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <div>
+          <span class="c-label">Phone</span>
+          <a class="c-val" href="tel:+17865898639">(786) 589-8639</a>
+        </div>
+      </div>
+      <div class="c-card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <div>
+          <span class="c-label">Address</span>
+          <span class="c-val">2980&nbsp;NW&nbsp;66th&nbsp;St, Miami,&nbsp;FL&nbsp;33147</span>
+        </div>
+      </div>
+      <div class="c-card email-card">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+        <div>
+          <span class="c-label">Email us</span>
+          <a class="c-val email" href="mailto:mcoatingsystemllc@gmail.com">mcoatingsystemllc<wbr>@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <span class="logo-name">Modern Coating System LLC</span>
+      <span class="logo-sub">Roofing · 2980&nbsp;NW&nbsp;66th&nbsp;St, Miami,&nbsp;FL&nbsp;33147</span>
+    </div>
+    <div>Call <a href="tel:+17865898639">(786) 589-8639</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+17865898639">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call (786) 589-8639
+  </a>
+</div>
+</body>
+</html>

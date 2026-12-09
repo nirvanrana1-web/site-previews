@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>JDR General Mechanic | Auto Repair in Miami, FL</title>
+<meta name="description" content="JDR General Mechanic: friendly auto repair at 1721 NW 23rd St, Miami, FL. Call (786) 630-2914.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  if (/[?&]capture=1/.test(location.search)) document.documentElement.classList.add('capture');
+</script>
+<style>
+:root{
+  --ink:#0f1720;
+  --steel:#1a2531;
+  --steel-2:#223040;
+  --line:#e3e7ec;
+  --bg:#f5f6f8;
+  --text:#1d2733;
+  --muted:#5b6876;
+  --accent:#f26b1d;
+  --accent-dark:#d4570f;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.15;color:var(--ink)}
+a{color:inherit}
+svg{display:block}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+@media(min-width:760px){.wrap{padding-left:28px;padding-right:28px}}
+
+/* Preview banner */
+.preview{background:#0a1017;color:#cfd6de;font-size:12.5px;text-align:center;padding:8px 16px;line-height:1.45}
+.preview strong{color:#fff;font-weight:600}
+
+/* Header */
+header{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
+.logo-mark{width:42px;height:42px;flex-shrink:0;border-radius:10px;background:var(--ink);display:flex;align-items:center;justify-content:center;color:var(--accent)}
+.logo-text{min-width:0}
+.logo-name{font-family:Archivo,sans-serif;font-weight:800;font-size:18px;color:var(--ink);line-height:1.1;display:block}
+.logo-sub{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:.04em;text-transform:uppercase}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:700;font-size:16px;border-radius:999px;padding:15px 24px;transition:background .15s,transform .15s,border-color .15s;line-height:1}
+.btn svg{width:20px;height:20px;flex-shrink:0}
+.btn-primary{background:var(--accent);color:#150c05}
+.btn-primary:hover{background:#ff7d30}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--steel-2)}
+.btn.head-call{display:none}
+@media(min-width:760px){.btn.head-call{display:inline-flex;padding:12px 20px;font-size:15px}}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,var(--ink) 0%,var(--steel) 60%,var(--steel-2) 100%);color:#dfe5eb;position:relative;overflow:hidden}
+.hero-in{display:grid;gap:36px;padding-top:48px;padding-bottom:56px;position:relative}
+.hero-in > div{min-width:0}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero h1{color:#fff;font-size:40px;font-weight:800;margin-top:12px;letter-spacing:-.01em}
+.hero .promise{font-size:20px;color:#fff;font-weight:600;margin-top:14px;line-height:1.4}
+.hero .lead{margin-top:14px;font-size:16.5px;color:#c3ccd6;max-width:540px}
+.hero .btn-row{margin-top:28px}
+.hero-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:24px;align-self:start}
+.hero-card h2{color:#fff;font-size:18px;margin-bottom:16px}
+.hc-row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid rgba(255,255,255,.08)}
+.hc-row:first-of-type{border-top:0;padding-top:0}
+.hc-ico{width:40px;height:40px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:rgba(242,107,29,.14);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.hc-ico svg{width:20px;height:20px}
+.hc-row > div{min-width:0}
+.hc-label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#93a0ae;font-weight:600}
+.hc-val{color:#fff;font-weight:600;font-size:16px}
+.hc-val a{text-decoration:none}
+@media(min-width:960px){
+  .hero-in{grid-template-columns:1.35fr 1fr;align-items:center;gap:56px;padding-top:80px;padding-bottom:88px}
+  .hero h1{font-size:56px}
+  .hero .promise{font-size:23px}
+}
+
+/* Strip */
+.strip{background:var(--accent);color:#150c05}
+.strip-in{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;padding-top:14px;padding-bottom:14px;font-weight:700;font-size:15px;text-align:center}
+.strip-in span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.strip-in span::before{content:"";width:7px;height:7px;border-radius:50%;background:#150c05;flex-shrink:0}
+
+/* Sections */
+section.block{padding-top:64px;padding-bottom:64px}
+@media(min-width:960px){section.block{padding-top:88px;padding-bottom:88px}}
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head h2{font-size:30px;margin-top:8px}
+.sec-head p{margin-top:12px;color:var(--muted);font-size:16.5px}
+.sec-head .kicker{color:var(--accent-dark)}
+@media(min-width:960px){.sec-head h2{font-size:38px}}
+.alt{background:var(--bg)}
+
+/* Services */
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.grid.four{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:14px}
+.badge{width:56px;height:56px;flex-shrink:0;align-self:flex-start;border-radius:50%;background:var(--ink);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.badge svg{width:28px;height:28px}
+.card h3{font-size:19px}
+.card p{color:var(--muted);font-size:15.5px}
+
+/* Why */
+.why-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;gap:16px;align-items:flex-start}
+.why-card .badge{width:50px;height:50px;background:rgba(242,107,29,.12);color:var(--accent-dark)}
+.why-card .badge svg{width:25px;height:25px}
+.why-card > div{min-width:0}
+.why-card h3{font-size:18px}
+.why-card p{color:var(--muted);font-size:15.5px;margin-top:4px}
+
+/* Visit */
+.visit{display:grid;gap:28px;align-items:center}
+.visit-panel{background:var(--ink);color:#d5dce4;border-radius:var(--radius);padding:28px;display:flex;gap:18px;align-items:flex-start}
+.visit-panel .badge{background:var(--accent);color:#150c05}
+.visit-panel > div{min-width:0}
+.visit-panel h3{color:#fff;font-size:20px}
+.visit-panel address{font-style:normal;margin-top:6px;font-size:17px;color:#fff}
+.visit-panel .btn{margin-top:18px;padding:12px 20px;font-size:15px}
+@media(min-width:900px){.visit{grid-template-columns:1.1fr 1fr;gap:48px}}
+.visit .sec-head{margin-bottom:0}
+
+/* Contact */
+.contact{background:linear-gradient(160deg,var(--ink),var(--steel));color:#cdd5de}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#b3bec9}
+.contact .sec-head .kicker{color:var(--accent)}
+.contact .btn-row{margin-bottom:36px}
+.c-grid{display:grid;gap:16px;grid-template-columns:1fr}
+.c-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:22px;display:flex;gap:14px;align-items:flex-start;text-decoration:none;min-width:0}
+.c-card:hover{border-color:rgba(255,255,255,.25)}
+.c-card .hc-ico{width:44px;height:44px}
+.c-card > div{min-width:0}
+.c-label{font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:#93a0ae;font-weight:600}
+.c-val{color:#fff;font-weight:700;font-size:17px;margin-top:2px}
+.c-sub{color:#dfe5eb;font-size:14.5px;margin-top:2px;overflow-wrap:normal;word-break:normal}
+@media(max-width:379px){
+  .c-card{padding:18px;gap:12px}
+  .c-card .hc-ico{width:38px;height:38px}
+  .c-sub{font-size:14px}
+}
+@media(min-width:760px){
+  .c-grid{grid-template-columns:1fr 1fr}
+  .c-email{grid-column:1/-1}
+}
+@media(min-width:1100px){
+  .c-grid{grid-template-columns:repeat(3,1fr)}
+  .c-email{grid-column:auto}
+}
+
+/* Footer */
+footer{background:#0a1017;color:#93a0ae;font-size:14.5px}
+.foot-in{display:flex;flex-direction:column;gap:14px;padding-top:32px;padding-bottom:32px}
+.foot-name{font-family:Archivo,sans-serif;font-weight:800;color:#fff;font-size:18px}
+footer a{color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+@media(min-width:760px){.foot-in{flex-direction:row;justify-content:space-between;align-items:center}}
+
+/* Sticky call bar (phone only) */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,16,23,.96);display:flex;gap:10px}
+.callbar .btn{flex:1;padding:14px 12px;font-size:15.5px}
+body{padding-bottom:76px}
+@media(min-width:760px){.callbar{display:none}body{padding-bottom:0}}
+html.capture .callbar{display:none !important}
+html.capture body{padding-bottom:0}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-engine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="12" height="10" rx="1"/><path d="M8 5h6"/><path d="M11 5v3"/><path d="M5 11H2v5h3"/><path d="M17 11h2l2-2v8l-2-2h-2"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+    <symbol id="i-brake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="13.5" r="8"/><circle cx="10.5" cy="13.5" r="2.5"/><path d="M14 3.2a11 11 0 0 1 7.3 7.3"/><path d="M15.5 2.5l1.2-.5M21.5 8.5l.5-1.2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8-8-2z"/></symbol>
+  </defs>
+</svg>
+
+<div class="preview">Free preview website made for <strong>JDR General Mechanic</strong>. Like it? It can be&nbsp;yours.</div>
+
+<header>
+  <div class="wrap head-in">
+    <a href="#top" class="logo" aria-label="JDR General Mechanic home">
+      <span class="logo-mark"><svg width="22" height="22"><use href="#i-wrench"/></svg></span>
+      <span class="logo-text">
+        <span class="logo-name">JDR General Mechanic</span>
+        <span class="logo-sub">Auto Repair</span>
+      </span>
+    </a>
+    <a class="btn btn-primary head-call" href="tel:+17866302914"><svg><use href="#i-phone"/></svg>(786) 630-2914</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="kicker">Auto Repair · Miami, FL</span>
+        <h1>JDR General Mechanic</h1>
+        <p class="promise">Honest, friendly car repair from a neighborhood shop on NW&nbsp;23rd&nbsp;St.</p>
+        <p class="lead">Strange noise, warning light or something just doesn't feel right? Give us a call and we'll help track down the cause and get you back on the road.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+17866302914"><svg><use href="#i-phone"/></svg>Call (786) 630-2914</a>
+          <a class="btn btn-ghost" href="sms:+17866302914"><svg><use href="#i-text"/></svg>Send a Text</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Visit or call the shop</h2>
+        <div class="hc-row">
+          <span class="hc-ico"><svg><use href="#i-pin"/></svg></span>
+          <div>
+            <div class="hc-label">Address</div>
+            <div class="hc-val">1721 NW 23rd St<br>Miami, FL 33142</div>
+          </div>
+        </div>
+        <div class="hc-row">
+          <span class="hc-ico"><svg><use href="#i-phone"/></svg></span>
+          <div>
+            <div class="hc-label">Phone</div>
+            <div class="hc-val"><a href="tel:+17866302914" style="white-space:nowrap">(786) 630-2914</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-in">
+      <span>Auto Repair</span>
+      <span>Friendly Service</span>
+      <span>Plain-Language Answers</span>
+    </div>
+  </div>
+
+  <section class="block alt" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2>Auto repair services</h2>
+        <p>From everyday mechanical problems to that light on your dash, here's how we can help keep your car running.</p>
+      </div>
+      <div class="grid two four">
+        <div class="card">
+          <span class="badge"><svg><use href="#i-wrench"/></svg></span>
+          <h3>General Repairs</h3>
+          <p>Mechanical repairs to help get your car running the way it should again.</p>
+        </div>
+        <div class="card">
+          <span class="badge"><svg><use href="#i-engine"/></svg></span>
+          <h3>Engine Trouble</h3>
+          <p>Rough running, odd sounds or a car that won't start? We'll help track down the cause.</p>
+        </div>
+        <div class="card">
+          <span class="badge"><svg><use href="#i-warn"/></svg></span>
+          <h3>Warning Lights</h3>
+          <p>A light came on and you're not sure why. Bring it in and we'll take a look.</p>
+        </div>
+        <div class="card">
+          <span class="badge"><svg><use href="#i-brake"/></svg></span>
+          <h3>Brake Concerns</h3>
+          <p>Squeaking, grinding or a pedal that feels off? Let us check it out.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Choose Us</span>
+        <h2>Why JDR General Mechanic</h2>
+      </div>
+      <div class="grid two">
+        <div class="why-card">
+          <span class="badge"><svg><use href="#i-chat"/></svg></span>
+          <div>
+            <h3>Straight Talk</h3>
+            <p>Clear, plain-language explanations so you know what's going on with your car.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <span class="badge"><svg><use href="#i-smile"/></svg></span>
+          <div>
+            <h3>Friendly Service</h3>
+            <p>A welcoming, down-to-earth shop where your questions are always welcome.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <span class="badge"><svg><use href="#i-pin"/></svg></span>
+          <div>
+            <h3>Easy to Find</h3>
+            <p>A local repair shop right on NW 23rd St, close to home and work.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <span class="badge"><svg><use href="#i-phone"/></svg></span>
+          <div>
+            <h3>One Call Away</h3>
+            <p>Talk to us directly about what your car is doing. No forms, no runaround.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="visit">
+    <div class="wrap visit">
+      <div class="sec-head">
+        <span class="kicker">Find Us</span>
+        <h2>Visit the shop</h2>
+        <p>Our shop is at 1721 NW 23rd St in Miami. Give us a call before you stop by and we'll help you figure out the next step for your car.</p>
+      </div>
+      <div class="visit-panel">
+        <span class="badge"><svg><use href="#i-pin"/></svg></span>
+        <div>
+          <h3>Shop address</h3>
+          <address>1721 NW 23rd St<br>Miami, FL 33142</address>
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=1721+NW+23rd+St+Miami+FL+33142" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2>Need your car looked at?</h2>
+        <p>Call the shop and tell us what's going on. We're happy to help.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="tel:+17866302914"><svg><use href="#i-phone"/></svg>Call (786) 630-2914</a>
+        <a class="btn btn-ghost" href="sms:+17866302914"><svg><use href="#i-text"/></svg>Send a Text</a>
+      </div>
+      <div class="c-grid">
+        <a class="c-card" href="tel:+17866302914">
+          <span class="hc-ico"><svg><use href="#i-phone"/></svg></span>
+          <div>
+            <div class="c-label">Call</div>
+            <div class="c-val" style="white-space:nowrap">(786) 630-2914</div>
+          </div>
+        </a>
+        <a class="c-card" href="https://www.google.com/maps/search/?api=1&amp;query=1721+NW+23rd+St+Miami+FL+33142" target="_blank" rel="noopener">
+          <span class="hc-ico"><svg><use href="#i-pin"/></svg></span>
+          <div>
+            <div class="c-label">Address</div>
+            <div class="c-val">1721 NW 23rd St</div>
+            <div class="c-sub">Miami, FL 33142</div>
+          </div>
+        </a>
+        <a class="c-card c-email" href="mailto:jdrgeneralmechanic2022@gmail.com">
+          <span class="hc-ico"><svg><use href="#i-mail"/></svg></span>
+          <div>
+            <div class="c-label">Email</div>
+            <div class="c-val">Email us</div>
+            <div class="c-sub">jdrgeneralmechanic2022<wbr>@gmail.com</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <div class="foot-name">JDR General Mechanic</div>
+      <div>1721 NW 23rd St, Miami, FL 33142</div>
+    </div>
+    <div><a href="tel:+17866302914">(786) 630-2914</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+17866302914"><svg><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-dark" href="sms:+17866302914" style="border:2px solid rgba(255,255,255,.25)"><svg><use href="#i-text"/></svg>Send a Text</a>
+</div>
+
+</body>
+</html>
