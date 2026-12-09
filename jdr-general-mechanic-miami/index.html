@@ -44,7 +44,8 @@ header{background:#fff;border-bottom:1px solid var(--line);position:relative;z-i
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
 .logo-mark{width:42px;height:42px;flex-shrink:0;border-radius:10px;background:var(--ink);display:flex;align-items:center;justify-content:center;color:var(--accent)}
 .logo-text{min-width:0}
-.logo-name{font-family:Archivo,sans-serif;font-weight:800;font-size:18px;color:var(--ink);line-height:1.1;display:block}
+.logo-name,.logo-sub{display:block}
+.logo-name{font-family:Archivo,sans-serif;font-weight:800;font-size:18px;color:var(--ink);line-height:1.1}
 .logo-sub{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:.04em;text-transform:uppercase}
 
 /* Buttons */
@@ -185,7 +186,7 @@ html.capture body{padding-bottom:0}
     <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
     <symbol id="i-engine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="12" height="10" rx="1"/><path d="M8 5h6"/><path d="M11 5v3"/><path d="M5 11H2v5h3"/><path d="M17 11h2l2-2v8l-2-2h-2"/></symbol>
     <symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
-    <symbol id="i-brake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="13.5" r="8"/><circle cx="10.5" cy="13.5" r="2.5"/><path d="M14 3.2a11 11 0 0 1 7.3 7.3"/><path d="M15.5 2.5l1.2-.5M21.5 8.5l.5-1.2"/></symbol>
+    <symbol id="i-brake" viewBox="0 0 24 24"><circle cx="10" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="2.2"/><g fill="currentColor"><circle cx="10" cy="10" r="1.25"/><circle cx="13.8" cy="12.8" r="1.25"/><circle cx="12.35" cy="17.25" r="1.25"/><circle cx="7.65" cy="17.25" r="1.25"/><circle cx="6.2" cy="12.8" r="1.25"/><path d="M12.17 1.69A12.5 12.5 0 0 1 22.31 11.83L19.85 12.26A10 10 0 0 0 11.74 4.15Z"/></g></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
     <symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></symbol>
     <symbol id="i-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8-8-2z"/></symbol>
@@ -211,9 +212,9 @@ html.capture body{padding-bottom:0}
   <section class="hero">
     <div class="wrap hero-in">
       <div>
-        <span class="kicker">Auto Repair · Miami, FL</span>
+        <span class="kicker">Neighborhood Car Repair · Miami</span>
         <h1>JDR General Mechanic</h1>
-        <p class="promise">Honest, friendly car repair from a neighborhood shop on NW&nbsp;23rd&nbsp;St.</p>
+        <p class="promise">Honest, friendly car repair from a local shop on NW&nbsp;23rd&nbsp;St.</p>
         <p class="lead">Strange noise, warning light or something just doesn't feel right? Give us a call and we'll help track down the cause and get you back on the road.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="tel:+17866302914"><svg><use href="#i-phone"/></svg>Call (786) 630-2914</a>
@@ -226,7 +227,7 @@ html.capture body{padding-bottom:0}
           <span class="hc-ico"><svg><use href="#i-pin"/></svg></span>
           <div>
             <div class="hc-label">Address</div>
-            <div class="hc-val">1721 NW 23rd St<br>Miami, FL 33142</div>
+            <div class="hc-val">1721&nbsp;NW&nbsp;23rd&nbsp;St<br>Miami, FL&nbsp;33142</div>
           </div>
         </div>
         <div class="hc-row">
@@ -242,9 +243,8 @@ html.capture body{padding-bottom:0}
 
   <div class="strip">
     <div class="wrap strip-in">
-      <span>Auto Repair</span>
-      <span>Friendly Service</span>
-      <span>Plain-Language Answers</span>
+      <span>Serving Miami, FL 33142</span>
+      <span>Talk Directly With the Shop</span>
     </div>
   </div>
 
@@ -305,14 +305,14 @@ html.capture body{padding-bottom:0}
           <span class="badge"><svg><use href="#i-pin"/></svg></span>
           <div>
             <h3>Easy to Find</h3>
-            <p>A local repair shop right on NW 23rd St, close to home and work.</p>
+            <p>A shop close to home and work, with directions just below.</p>
           </div>
         </div>
         <div class="why-card">
           <span class="badge"><svg><use href="#i-phone"/></svg></span>
           <div>
-            <h3>One Call Away</h3>
-            <p>Talk to us directly about what your car is doing. No forms, no runaround.</p>
+            <h3>Simple to Reach</h3>
+            <p>Call or email with your questions about what your car is doing. No forms, no runaround.</p>
           </div>
         </div>
       </div>
@@ -324,13 +324,13 @@ html.capture body{padding-bottom:0}
       <div class="sec-head">
         <span class="kicker">Find Us</span>
         <h2>Visit the shop</h2>
-        <p>Our shop is at 1721 NW 23rd St in Miami. Give us a call before you stop by and we'll help you figure out the next step for your car.</p>
+        <p>Give us a call before you stop by and we'll help you figure out the next step for your car.</p>
       </div>
       <div class="visit-panel">
         <span class="badge"><svg><use href="#i-pin"/></svg></span>
         <div>
           <h3>Shop address</h3>
-          <address>1721 NW 23rd St<br>Miami, FL 33142</address>
+          <address>1721&nbsp;NW&nbsp;23rd&nbsp;St<br>Miami, FL&nbsp;33142</address>
           <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=1721+NW+23rd+St+Miami+FL+33142" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>Get Directions</a>
         </div>
       </div>
@@ -360,8 +360,8 @@ html.capture body{padding-bottom:0}
           <span class="hc-ico"><svg><use href="#i-pin"/></svg></span>
           <div>
             <div class="c-label">Address</div>
-            <div class="c-val">1721 NW 23rd St</div>
-            <div class="c-sub">Miami, FL 33142</div>
+            <div class="c-val">1721&nbsp;NW&nbsp;23rd&nbsp;St</div>
+            <div class="c-sub">Miami, FL&nbsp;33142</div>
           </div>
         </a>
         <a class="c-card c-email" href="mailto:jdrgeneralmechanic2022@gmail.com">
@@ -381,7 +381,7 @@ html.capture body{padding-bottom:0}
   <div class="wrap foot-in">
     <div>
       <div class="foot-name">JDR General Mechanic</div>
-      <div>1721 NW 23rd St, Miami, FL 33142</div>
+      <div>Auto repair · Miami, FL&nbsp;33142</div>
     </div>
     <div><a href="tel:+17866302914">(786) 630-2914</a></div>
   </div>
